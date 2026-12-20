@@ -1,0 +1,2530 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>شیراز دی ۱۴۰۵ | سفرنامه اکیپ دانشگاهی 🚂✨</title>
+  <meta name="description" content="برنامه کامل ساعت‌به‌ساعت سفر شیراز و تخت جمشید (دی ۱۴۰۵) با عکس واقعی، تیزر استوری، نقشه زنده و ماهواره‌ای، لینک مستقیم گوگل‌مپ و راهنمای کافه‌ها و اقامت." />
+  <meta property="og:title" content="برنامه سفر شیراز و تخت جمشید | اکیپ دی ۱۴۰۵ 🚂✨" />
+  <meta property="og:description" content="برنامه ساعت‌به‌ساعت، تیزر استوری، عکس واقعی همه جاها، نقشه زنده و ماهواره‌ای با لینک مستقیم گوگل‌مپ و بهترین کافه‌ها و لوکیشن‌های عکاسی شیراز!" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a6c74" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕌</text></svg>" />
+
+  <!-- Persian Font (Vazirmatn) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" />
+
+  <!-- Leaflet Real Interactive Map -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" />
+
+  <style>
+    /* ========= SHIRAZ HERITAGE THEME (LIGHT DEFAULT: KAASHI TURQUOISE, PERSEPOLIS SANDSTONE, NASIR ROSE & SAFFRON) ========= */
+    :root {
+      --bg: #faf4ea;
+      --bg-2: #f1e6d4;
+      --card: #fffdf9;
+      --card-2: #f7efe2;
+      --glass: rgba(250, 244, 234, 0.9);
+      --text: #1f1b18;
+      --muted: #64584c;
+      --border: #e5d6be;
+      --border-strong: #d3be9c;
+
+      /* Shiraz Signature Palette */
+      --teal: #0a6e77;          /* فیروزه‌ای کاشی شیراز */
+      --teal-deep: #084d57;     /* لاجوردی سعدیه */
+      --teal-soft: rgba(10, 110, 119, 0.11);
+      --gold: #c97212;          /* نارنج و زعفران شیراز */
+      --gold-bright: #e99a2c;
+      --gold-soft: rgba(201, 114, 18, 0.13);
+      --rose: #b82d5b;          /* صورتی نصیرالملک و گل‌سرخ */
+      --rose-soft: rgba(184, 45, 91, 0.11);
+      --brick: #a8452b;         /* آجری ارگ کریم‌خان */
+      --green: #167a52;         /* سرو و نارنجستان باغ ارم */
+      --green-soft: rgba(22, 122, 82, 0.12);
+      --lapis: #2a4d8f;
+
+      --shadow: 0 10px 28px rgba(72, 48, 22, 0.08);
+      --shadow-lg: 0 18px 44px rgba(45, 29, 14, 0.14);
+      --radius: 20px;
+      --radius-sm: 13px;
+      --popup-bg: #fffdf9;
+      --popup-text: #1f1b18;
+      --popup-muted: #64584c;
+    }
+
+    /* ========= NIGHT OF HAFEZIEH (DARK MODE: LAPIS NIGHT SKY + WARM LANTERN GOLD) ========= */
+    [data-theme="dark"] {
+      --bg: #0c141d;
+      --bg-2: #121e2b;
+      --card: #152230;
+      --card-2: #1b2b3c;
+      --glass: rgba(12, 20, 29, 0.88);
+      --text: #f7f1e6;
+      --muted: #a6b4c2;
+      --border: rgba(233, 196, 132, 0.13);
+      --border-strong: rgba(233, 196, 132, 0.25);
+
+      --teal: #2ac7d3;
+      --teal-deep: #149aa6;
+      --teal-soft: rgba(42, 199, 211, 0.15);
+      --gold: #f4b249;
+      --gold-bright: #ffd07a;
+      --gold-soft: rgba(244, 178, 73, 0.16);
+      --rose: #f16190;
+      --rose-soft: rgba(241, 97, 144, 0.16);
+      --brick: #e37b5b;
+      --green: #3cd494;
+      --green-soft: rgba(60, 212, 148, 0.15);
+      --lapis: #7ea3f2;
+
+      --shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+      --shadow-lg: 0 22px 54px rgba(0, 0, 0, 0.58);
+      --popup-bg: #152230;
+      --popup-text: #f7f1e6;
+      --popup-muted: #a6b4c2;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      font-family: "Vazirmatn", "Segoe UI", Tahoma, -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 92% 4%, var(--rose-soft), transparent 28%),
+        radial-gradient(circle at 8% 12%, var(--teal-soft), transparent 32%);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 14.5px;
+      overflow-x: hidden;
+      padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
+      transition: background-color 0.25s, color 0.25s;
+    }
+
+    a { color: inherit; }
+    button { font-family: inherit; }
+
+    /* Authentic Persian Tile Ornamental Strip */
+    .persian-tile-strip {
+      height: 10px;
+      width: 100%;
+      background-color: var(--teal-deep);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='10' viewBox='0 0 36 10'%3E%3Cpath d='M0 5 L9 0 L18 5 L9 10 Z' fill='%23e99a2c' opacity='0.85'/%3E%3Cpath d='M18 5 L27 0 L36 5 L27 10 Z' fill='%23b82d5b' opacity='0.85'/%3E%3Ccircle cx='9' cy='5' r='1.8' fill='%23fffdf9'/%3E%3Ccircle cx='27' cy='5' r='1.8' fill='%232ac7d3'/%3E%3C/svg%3E");
+      background-repeat: repeat-x;
+      background-size: 36px 10px;
+    }
+
+    @keyframes shimmer {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+    .img-loading-bg {
+      background: linear-gradient(110deg, #e7d8c2 25%, #f5ebd9 45%, #e7d8c2 65%);
+      background-size: 200% 100%;
+      animation: shimmer 1.8s infinite linear;
+    }
+    [data-theme="dark"] .img-loading-bg {
+      background: linear-gradient(110deg, #162433 25%, #23374d 45%, #162433 65%);
+      background-size: 200% 100%;
+    }
+
+    /* TOP BAR */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 500;
+      background: var(--glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 900;
+      font-size: 14.5px;
+      color: var(--teal);
+      white-space: nowrap;
+    }
+    .brand-gem {
+      width: 12px;
+      height: 12px;
+      transform: rotate(45deg);
+      border-radius: 3px;
+      background: linear-gradient(135deg, var(--teal), var(--gold-bright));
+      box-shadow: 0 0 0 2px var(--rose-soft);
+      flex-shrink: 0;
+    }
+    .desktop-nav { display: flex; gap: 3px; }
+    .desktop-nav a {
+      text-decoration: none;
+      font-size: 12.8px;
+      font-weight: 700;
+      color: var(--muted);
+      padding: 6px 11px;
+      border-radius: 999px;
+      transition: 0.2s;
+    }
+    .desktop-nav a:hover { color: var(--teal); background: var(--teal-soft); }
+    @media (max-width: 780px) { .desktop-nav { display: none; } }
+
+    .theme-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* MOBILE BOTTOM NAV */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+      left: 10px;
+      right: 10px;
+      z-index: 600;
+      background: var(--glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      padding: 5px 6px;
+      box-shadow: var(--shadow-lg);
+      justify-content: space-between;
+      align-items: center;
+      gap: 2px;
+    }
+    .mobile-nav a {
+      flex: 1;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1px;
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--muted);
+      padding: 6px 2px;
+      border-radius: 13px;
+      transition: 0.15s;
+    }
+    .mobile-nav a .ico { font-size: 16px; line-height: 1.15; }
+    .mobile-nav a.active { color: var(--teal); background: var(--teal-soft); }
+    @media (max-width: 780px) { .mobile-nav { display: flex; } }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 14px; }
+
+    /* ========= CINEMATIC SHIRAZ HERO (ZERO-OVERLAP FLEX FLOW) ========= */
+    .hero-wrap {
+      max-width: 1120px;
+      margin: 14px auto 0;
+      padding: 0 14px;
+    }
+    .hero {
+      position: relative;
+      border-radius: 26px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 16px 18px 22px;
+      box-shadow: var(--shadow-lg);
+      background: linear-gradient(145deg, #0b4a54 0%, #5c1f3c 55%, #7c4213 100%);
+      border: 1px solid var(--border-strong);
+      color: #fff;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 0.7s ease, transform 8s ease;
+      transform: scale(1.04);
+    }
+    .hero-bg.loaded { opacity: 1; transform: scale(1); }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg,
+          rgba(12, 24, 34, 0.56) 0%,
+          rgba(12, 24, 34, 0.14) 26%,
+          rgba(16, 22, 30, 0.74) 58%,
+          rgba(14, 18, 24, 0.96) 100%),
+        radial-gradient(circle at 86% 14%, rgba(184, 45, 91, 0.34), transparent 44%),
+        radial-gradient(circle at 12% 18%, rgba(10, 110, 119, 0.32), transparent 44%);
+    }
+
+    /* Normal-flow top row: impossible to ever collide with content! */
+    .hero-top-bar {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .hero-loc-tag {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #ffe3ad;
+      background: rgba(14, 20, 28, 0.55);
+      border: 1px solid rgba(255, 215, 140, 0.35);
+      padding: 4px 11px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      white-space: nowrap;
+    }
+    .hero-switcher {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      max-width: 100%;
+      scrollbar-width: none;
+      padding: 2px 0;
+    }
+    .hero-switcher::-webkit-scrollbar { display: none; }
+    .hero-sw-btn {
+      border: 1px solid rgba(255,255,255,0.28);
+      background: rgba(12, 18, 26, 0.55);
+      color: rgba(255,255,255,0.9);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: 0.15s;
+    }
+    .hero-sw-btn.active {
+      background: #e99a2c;
+      color: #1c1204;
+      border-color: #ffd38a;
+      font-weight: 900;
+    }
+
+    /* Clear visual window so the Shiraz photograph breathes! */
+    .hero-photo-window {
+      height: 115px;
+      position: relative;
+      z-index: 2;
+    }
+    @media (max-width: 640px) { .hero-photo-window { height: 78px; } }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+    }
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .pill.gold {
+      background: rgba(233, 154, 44, 0.26);
+      border-color: rgba(255, 211, 138, 0.52);
+      color: #ffe7b8;
+    }
+    .hero h1 {
+      font-size: clamp(23px, 5vw, 39px);
+      font-weight: 900;
+      line-height: 1.32;
+      margin-bottom: 10px;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #ffd480, #ff8eb3, #66e6f0);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-sub {
+      font-size: 13.8px;
+      color: rgba(255, 250, 242, 0.88);
+      max-width: 720px;
+      margin-bottom: 16px;
+      line-height: 1.75;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 18px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: linear-gradient(135deg, #c92d60, #e3881d);
+      color: #fff;
+      text-decoration: none;
+      border: none;
+      padding: 11px 17px;
+      border-radius: 14px;
+      font-size: 13.2px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 8px 22px rgba(201, 45, 96, 0.35);
+      transition: transform 0.15s;
+    }
+    .btn-primary:hover { transform: translateY(-2px); }
+    .btn-teal {
+      background: linear-gradient(135deg, #0c7e88, #095963);
+      box-shadow: 0 8px 20px rgba(10, 110, 119, 0.3);
+    }
+    .btn-glass {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: rgba(255, 255, 255, 0.13);
+      color: #fff;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 10px 14px;
+      border-radius: 14px;
+      font-size: 13px;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+      cursor: pointer;
+    }
+    @media (max-width: 560px) {
+      .hero { padding: 14px 14px 18px; border-radius: 22px; }
+      .hero-cta-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+      .hero-cta-row .cta-full { grid-column: 1 / -1; }
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    @media (max-width: 720px) { .hero-stats { grid-template-columns: repeat(2, 1fr); } }
+    .hstat {
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 13px;
+      padding: 10px 11px;
+      backdrop-filter: blur(8px);
+    }
+    .hstat-l { font-size: 10.8px; color: rgba(255,248,238,0.78); }
+    .hstat-v { font-size: 13.2px; font-weight: 800; margin-top: 2px; }
+
+    /* SECTION HEADERS */
+    section { margin-top: 34px; }
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .sec-kicker {
+      font-size: 11.8px;
+      font-weight: 800;
+      color: var(--rose);
+      margin-bottom: 2px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .sec-title {
+      font-size: clamp(18.5px, 3.2vw, 24px);
+      font-weight: 900;
+      line-height: 1.32;
+      color: var(--text);
+    }
+    .sec-sub { font-size: 12.6px; color: var(--muted); }
+
+    /* HIGHLIGHT STORY REEL */
+    .reel {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      padding: 2px 2px 10px;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+    }
+    .reel::-webkit-scrollbar { height: 5px; }
+    .reel::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 99px; }
+    .story-card {
+      flex: 0 0 218px;
+      height: 282px;
+      border-radius: 22px;
+      overflow: hidden;
+      position: relative;
+      scroll-snap-align: start;
+      cursor: pointer;
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow);
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    @media (max-width: 520px) {
+      .story-card { flex: 0 0 72vw; max-width: 242px; height: 274px; }
+    }
+    .story-card:hover { transform: translateY(-4px); border-color: var(--gold); }
+    .story-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: transform 0.5s ease, opacity 0.45s ease;
+    }
+    .story-card img.loaded { opacity: 1; }
+    .story-card:hover img { transform: scale(1.06); }
+    .story-grad {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(16,12,8,0.12) 0%, rgba(16,12,8,0.18) 46%, rgba(16,12,8,0.92) 100%);
+    }
+    .story-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 10.8px;
+      font-weight: 800;
+      color: #fff;
+      background: rgba(12, 22, 30, 0.62);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 226, 175, 0.32);
+    }
+    .story-body {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 13px 14px;
+      color: #fff;
+    }
+    .story-body h3 { font-size: 15px; font-weight: 900; line-height: 1.3; }
+    .story-body p { font-size: 11.8px; color: rgba(255,248,238,0.85); margin-top: 3px; line-height: 1.5; }
+
+    /* VIDEO HUB */
+    .video-hub {
+      margin-top: 12px;
+      background: linear-gradient(135deg, var(--teal-soft), var(--gold-soft));
+      border: 1px solid var(--border-strong);
+      border-radius: 18px;
+      padding: 14px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .video-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+    @media (max-width: 560px) {
+      .video-btns { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+      .video-btns .vb-full { grid-column: 1 / -1; }
+    }
+
+    /* WINTER DAYLIGHT & REALITY CHECK */
+    .daylight-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .sun-bar {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+      margin: 14px 0 12px;
+    }
+    @media (max-width: 760px) { .sun-bar { grid-template-columns: 1fr; gap: 7px; } }
+    .sun-seg {
+      border-radius: 13px;
+      padding: 10px 12px;
+      font-size: 12px;
+      line-height: 1.5;
+      border: 1px solid var(--border);
+      background: var(--card-2);
+    }
+    .sun-seg strong { display: block; font-size: 12.4px; margin-bottom: 2px; color: var(--text); }
+    .s-dawn { border-right: 4px solid var(--rose); }
+    .s-noon { border-right: 4px solid var(--gold); }
+    .s-gold { border-right: 4px solid var(--brick); }
+    .s-night { border-right: 4px solid var(--lapis); }
+    .s-train { border-right: 4px solid var(--teal); }
+
+    .facts-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+    @media (max-width: 760px) { .facts-row { grid-template-columns: 1fr; } }
+    .fact-pill {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 12.6px;
+      color: var(--muted);
+    }
+    .fact-pill strong { color: var(--text); display: block; margin-bottom: 3px; font-size: 13px; }
+
+    /* 2-SCENARIO COMPARISON SWITCHER */
+    .scen-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 700px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      text-align: right;
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 16px 17px;
+      cursor: pointer;
+      color: var(--text);
+      box-shadow: var(--shadow);
+      transition: all 0.2s;
+    }
+    .scen-card:hover { border-color: var(--teal); }
+    .scen-card.active {
+      border-color: var(--teal);
+      background: linear-gradient(160deg, var(--teal-soft), var(--card) 65%);
+      box-shadow: 0 12px 28px rgba(10, 110, 119, 0.16);
+    }
+    .scen-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 7px;
+    }
+    .scen-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11.2px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .scen-badge.win { background: var(--green-soft); color: var(--green); }
+    .scen-badge.fast { background: var(--gold-soft); color: var(--gold); }
+    .scen-check {
+      font-size: 11px;
+      font-weight: 900;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--teal);
+      color: #fff;
+      display: none;
+    }
+    .scen-card.active .scen-check { display: inline-block; }
+    .scen-card h3 { font-size: 16.5px; font-weight: 900; margin-bottom: 4px; }
+    .scen-card .s-dates { font-size: 12.4px; color: var(--muted); margin-bottom: 10px; }
+    .scen-bullets { display: flex; flex-wrap: wrap; gap: 6px; }
+    .mini-chip {
+      font-size: 11.2px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 8px;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+    }
+
+    .pitch-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--teal);
+      border-radius: var(--radius);
+      padding: 15px 17px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow);
+    }
+    .pitch-text { flex: 1 1 320px; font-size: 13.3px; }
+    .pitch-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; width: 100%; }
+    @media (min-width: 820px) { .pitch-kpis { width: auto; } }
+    @media (max-width: 520px) { .pitch-kpis { grid-template-columns: repeat(2, 1fr); } }
+    .pkpi {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 7px 10px;
+      text-align: center;
+    }
+    .pkpi small { display: block; font-size: 10.8px; color: var(--muted); }
+    .pkpi strong { font-size: 12.8px; }
+
+    /* VISUAL DAY TIMELINE */
+    .day-section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+    .day-head {
+      padding: 14px 16px;
+      background: linear-gradient(90deg, var(--teal-soft), var(--card-2));
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .day-head-left { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+    .day-tag {
+      color: #fff;
+      font-weight: 900;
+      font-size: 11.8px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .day-head h3 { font-size: 15.5px; font-weight: 900; line-height: 1.4; }
+    .day-route-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 8px 13px;
+      border-radius: 12px;
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      color: var(--teal);
+      transition: 0.2s;
+    }
+    .day-route-btn:hover { background: var(--teal); color: #fff; border-color: var(--teal); }
+    @media (max-width: 600px) { .day-route-btn { width: 100%; } }
+
+    .stops-list {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+    .stop-card {
+      display: grid;
+      grid-template-columns: 175px 1fr;
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    @media (max-width: 640px) { .stop-card { grid-template-columns: 1fr; } }
+    .stop-img-wrap {
+      position: relative;
+      min-height: 165px;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    @media (max-width: 640px) { .stop-img-wrap { height: 196px; } }
+    .stop-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      opacity: 0;
+      transition: opacity 0.45s ease, transform 0.4s ease;
+    }
+    .stop-img-wrap img.loaded { opacity: 1; }
+    .stop-img-wrap:hover img { transform: scale(1.05); }
+    .stop-img-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(12,16,20,0.45) 0%, transparent 36%, transparent 64%, rgba(12,16,20,0.5) 100%);
+      pointer-events: none;
+    }
+    .stop-time-badge {
+      position: absolute;
+      top: 9px;
+      right: 9px;
+      background: rgba(14, 20, 28, 0.8);
+      color: #ffe2a8;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 214, 140, 0.35);
+      backdrop-filter: blur(6px);
+    }
+    .img-zoom-badge {
+      position: absolute;
+      bottom: 9px;
+      left: 9px;
+      background: rgba(14, 20, 28, 0.72);
+      color: #fff;
+      font-size: 10.8px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+    }
+
+    .stop-body {
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 9px;
+    }
+    .stop-title { font-size: 15.2px; font-weight: 900; line-height: 1.4; margin-bottom: 3px; }
+    .stop-desc { font-size: 12.9px; color: var(--muted); line-height: 1.72; }
+    .stop-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 9px;
+      padding-top: 4px;
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+    .chip {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--border);
+    }
+    .chip.photo { background: var(--rose-soft); color: var(--rose); border-color: transparent; }
+    .chip.move { background: var(--teal-soft); color: var(--teal); border-color: transparent; }
+    .chip.warn { background: var(--gold-soft); color: var(--gold); border-color: transparent; }
+
+    .stop-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    @media (max-width: 560px) {
+      .stop-actions { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+    }
+    .gmap-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 8px 12px;
+      border-radius: 11px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      border: 1px solid rgba(10, 110, 119, 0.28);
+      white-space: nowrap;
+      transition: 0.15s;
+    }
+    .gmap-btn:hover { background: var(--teal); color: #fff; }
+    .map-focus-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 11px;
+      border-radius: 11px;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border-strong);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .map-focus-btn:hover { border-color: var(--teal); color: var(--teal); }
+
+    /* REAL INTERACTIVE LEAFLET MAP */
+    .map-shell {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .map-toolbar {
+      padding: 12px 13px;
+      background: var(--card-2);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .tool-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 7px;
+    }
+    .pill-group {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      max-width: 100%;
+      scrollbar-width: none;
+      padding: 1px 0;
+    }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .m-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--card);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 999px;
+      font-size: 11.8px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: 0.15s;
+    }
+    .m-btn.active { background: var(--teal); color: #fff; border-color: var(--teal); }
+    .m-btn.gold.active { background: var(--gold); color: #fff; border-color: var(--gold); }
+
+    .map-stage { position: relative; }
+    #realMap {
+      width: 100%;
+      height: 490px;
+      z-index: 1;
+      background: var(--bg-2);
+    }
+    @media (max-width: 640px) { #realMap { height: 375px; } }
+    .map-lock-btn {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 410;
+      border: 1px solid var(--border-strong);
+      background: var(--card);
+      color: var(--text);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 6px 11px;
+      border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.22);
+      cursor: pointer;
+      display: none;
+    }
+    @media (max-width: 780px) { .map-lock-btn { display: inline-flex; align-items: center; gap: 4px; } }
+
+    .map-legend {
+      padding: 11px 14px;
+      background: var(--card-2);
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.8px;
+      color: var(--muted);
+    }
+    .legend-dots { display: flex; flex-wrap: wrap; gap: 10px; }
+    .ldot { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; }
+    .ldot i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+    /* Custom Leaflet Popup */
+    .leaflet-popup-content-wrapper {
+      background: var(--popup-bg) !important;
+      color: var(--popup-text) !important;
+      border: 1px solid var(--border-strong);
+      border-radius: 16px !important;
+      padding: 0 !important;
+      overflow: hidden;
+      font-family: "Vazirmatn", Tahoma, sans-serif !important;
+      direction: rtl;
+      text-align: right;
+      box-shadow: 0 14px 32px rgba(0,0,0,0.32) !important;
+    }
+    .leaflet-popup-tip { background: var(--popup-bg) !important; }
+    .leaflet-popup-content { margin: 0 !important; width: 228px !important; }
+    .pop-img { width: 100%; height: 112px; object-fit: cover; display: block; background: var(--bg-2); }
+    .pop-body { padding: 10px 12px; }
+    .pop-title { font-size: 13.5px; font-weight: 900; margin-bottom: 3px; }
+    .pop-desc { font-size: 11.4px; color: var(--popup-muted); line-height: 1.55; margin-bottom: 8px; }
+    .pop-link {
+      display: block;
+      text-align: center;
+      background: var(--teal);
+      color: #fff !important;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 11.8px;
+      padding: 7px 10px;
+      border-radius: 10px;
+    }
+    .custom-pin {
+      width: 28px;
+      height: 28px;
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(-45deg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2.5px solid #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.38);
+    }
+    .custom-pin span {
+      transform: rotate(45deg);
+      font-size: 11.5px;
+      font-weight: 900;
+      color: #fff;
+      font-family: "Vazirmatn", Tahoma, sans-serif;
+    }
+
+    /* STAY CARDS */
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .stay-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    @media (max-width: 780px) { .stay-grid { grid-template-columns: 1fr; } }
+    .stay-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 15px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .stay-card h4 { font-size: 14.5px; font-weight: 900; display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .stay-card p { font-size: 12.6px; color: var(--muted); }
+
+    /* FOOD & CAFES */
+    .food-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 285px), 1fr));
+      gap: 14px;
+    }
+    .food-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    .food-img {
+      height: 180px;
+      position: relative;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .food-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 0.45s, transform 0.4s;
+    }
+    .food-img img.loaded { opacity: 1; }
+    .food-card:hover .food-img img { transform: scale(1.05); }
+    .food-tag {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(14, 20, 28, 0.72);
+      color: #ffe4b0;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+    }
+    .food-body {
+      padding: 14px 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      gap: 10px;
+    }
+    .food-body h3 { font-size: 15px; font-weight: 900; margin-bottom: 4px; }
+    .food-body p { font-size: 12.6px; color: var(--muted); }
+    .food-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+
+    /* TRAIN & CHECKLIST */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 780px) { .two-col { grid-template-columns: 1fr; } }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 9px 4px;
+      border-bottom: 1px dashed var(--border);
+      cursor: pointer;
+      font-size: 12.8px;
+      line-height: 1.6;
+    }
+    .check-item:last-child { border-bottom: none; }
+    .check-item input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--teal); cursor: pointer; flex-shrink: 0; }
+    .check-item.done span { text-decoration: line-through; opacity: 0.5; }
+
+    /* LIGHTBOX MODAL */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(10, 14, 18, 0.86);
+      backdrop-filter: blur(12px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+    }
+    .lightbox.open { display: flex; }
+    .lb-card {
+      background: var(--card);
+      border: 1px solid var(--border-strong);
+      border-radius: 22px;
+      max-width: 640px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.55);
+    }
+    .lb-img-wrap { position: relative; max-height: 44vh; overflow: hidden; background: var(--bg-2); }
+    .lb-img-wrap img { width: 100%; max-height: 44vh; object-fit: cover; display: block; }
+    .lb-close {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(12,18,24,0.72);
+      color: #fff;
+      font-size: 17px;
+      cursor: pointer;
+    }
+    .lb-body { padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; }
+    .lb-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 8px; margin-top: 4px; }
+
+    /* CINEMATIC STORY TRAILER */
+    .trailer-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 950;
+      background: #070b10;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+    .trailer-modal.open { display: flex; }
+    .trailer-stage {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      height: 100%;
+      overflow: hidden;
+      background: #0c141d;
+    }
+    @media (min-width: 600px) {
+      .trailer-stage { height: 88vh; max-height: 820px; border-radius: 26px; border: 1px solid rgba(255,220,160,0.22); }
+    }
+    .trailer-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.0);
+      transition: transform 5.2s linear, opacity 0.45s ease;
+    }
+    .trailer-img.zooming { transform: scale(1.12); }
+    .trailer-vignette {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(8,14,20,0.72) 0%, rgba(8,14,20,0.06) 35%, rgba(8,14,20,0.34) 58%, rgba(8,14,20,0.96) 100%);
+      pointer-events: none;
+    }
+    .trailer-bars {
+      position: absolute;
+      top: calc(12px + env(safe-area-inset-top, 0px));
+      left: 12px;
+      right: 12px;
+      z-index: 5;
+      display: flex;
+      gap: 4px;
+      direction: ltr;
+    }
+    .t-bar { flex: 1; height: 3.5px; background: rgba(255,255,255,0.28); border-radius: 99px; overflow: hidden; }
+    .t-bar-fill { height: 100%; width: 0%; background: #ffd480; border-radius: 99px; }
+    .trailer-top {
+      position: absolute;
+      top: calc(24px + env(safe-area-inset-top, 0px));
+      left: 14px;
+      right: 14px;
+      z-index: 6;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #fff;
+    }
+    .trailer-tap-zones {
+      position: absolute;
+      inset: 72px 0 210px;
+      z-index: 4;
+      display: flex;
+    }
+    .trailer-tap-zones div { flex: 1; cursor: pointer; }
+    .trailer-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 6;
+      padding: 18px 16px calc(18px + env(safe-area-inset-bottom, 0px));
+      color: #fff;
+    }
+    .trailer-kicker {
+      display: inline-block;
+      font-size: 11.2px;
+      font-weight: 800;
+      color: #ffe2a3;
+      background: rgba(233, 154, 44, 0.25);
+      border: 1px solid rgba(255, 212, 128, 0.45);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 7px;
+    }
+    .trailer-caption h3 { font-size: 20px; font-weight: 900; line-height: 1.3; margin-bottom: 5px; }
+    .trailer-caption p { font-size: 12.8px; color: rgba(255,248,238,0.88); margin-bottom: 12px; }
+    .trailer-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+    .vid-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-decoration: none;
+      font-size: 11.8px;
+      font-weight: 800;
+      padding: 8px 10px;
+      border-radius: 11px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.24);
+      color: #fff;
+      backdrop-filter: blur(8px);
+      cursor: pointer;
+    }
+    .vid-pill.aparat { background: rgba(184, 45, 91, 0.45); border-color: rgba(241, 97, 144, 0.65); }
+    .vid-pill.teal { background: #14a3b0; color: #fff; border-color: #2ac7d3; }
+    .vid-pill.full { grid-column: 1 / -1; }
+
+    .footer {
+      text-align: center;
+      font-size: 11.8px;
+      color: var(--muted);
+      margin-top: 38px;
+      padding: 0 12px 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PERSIAN TILE TOP RIBBON -->
+  <div class="persian-tile-strip"></div>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><span class="brand-gem"></span> سفرنامه شیراز • دی ۱۴۰۵</div>
+      <nav class="desktop-nav">
+        <a href="#highlights">چرا شیراز؟</a>
+        <a href="#itinerary">برنامه سفر</a>
+        <a href="#map-section">نقشه واقعی</a>
+        <a href="#stay">اقامت</a>
+        <a href="#food">غذا و کافه</a>
+        <a href="#train">قطار و چک‌لیست</a>
+      </nav>
+      <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">🌙 شب حافظیه</button>
+    </div>
+  </header>
+
+  <!-- MOBILE BOTTOM NAV -->
+  <nav class="mobile-nav" aria-label="ناوبری موبایل">
+    <a href="#itinerary" class="active"><span class="ico">🗓</span><span>برنامه</span></a>
+    <a href="#map-section"><span class="ico">🗺</span><span>نقشه</span></a>
+    <a href="#stay"><span class="ico">🏡</span><span>اقامت</span></a>
+    <a href="#food"><span class="ico">🍽</span><span>کافه</span></a>
+    <a href="#train"><span class="ico">🎒</span><span>چک‌لیست</span></a>
+  </nav>
+
+  <!-- CINEMATIC SHIRAZ HERO -->
+  <div class="hero-wrap">
+    <div class="hero">
+      <img class="hero-bg" id="heroBgImg" data-wiki="nasir" alt="مسجد نصیرالملک شیراز" />
+      <div class="hero-overlay"></div>
+
+      <!-- Normal-flow top bar (NEVER overlaps pills or title on mobile!) -->
+      <div class="hero-top-bar">
+        <span class="hero-loc-tag">🕌 شیراز • فارس</span>
+        <div class="hero-switcher" aria-label="تغییر تصویر پس‌زمینه">
+          <button class="hero-sw-btn active" onclick="setHeroBg('nasir', this)">نصیرالملک</button>
+          <button class="hero-sw-btn" onclick="setHeroBg('persepolis', this)">تخت جمشید</button>
+          <button class="hero-sw-btn" onclick="setHeroBg('eram', this)">باغ ارم</button>
+          <button class="hero-sw-btn" onclick="setHeroBg('hafez', this)">حافظیه</button>
+        </div>
+      </div>
+
+      <!-- Photo breathing space -->
+      <div class="hero-photo-window"></div>
+
+      <div class="hero-content">
+        <div class="hero-pills">
+          <span class="pill">🚆 ۲ کوپه دربست تهران ↔ شیراز</span>
+          <span class="pill">👥 اکیپ ۶ تا ۸ نفره</span>
+          <span class="pill gold">🎉 چهارشنبه ۱۶ دی = تعطیل عید مبعث</span>
+        </div>
+        <h1>سه روز تاریخ، کاشی‌کاری و <span>ماندگارترین سفر اکیپ!</span></h1>
+        <p class="hero-sub">
+          از مافیا و چای تو ۲ کوپه دربست قطار تا رقص نور ۸ صبح نصیرالملک، غروب روی ستون‌های تخت جمشید، فال حافظ زیر نور شب و فالوده پشت دیوار آجری ارگ کریم‌خان!
+        </p>
+        <div class="hero-cta-row">
+          <button onclick="openTrailer(0)" class="btn-primary cta-full">🎬 پخش تیزر استوری سفر</button>
+          <a href="#itinerary" class="btn-glass">🗓 برنامه ساعت‌به‌ساعت</a>
+          <a href="#map-section" class="btn-glass">🗺 نقشه ماهواره‌ای</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat">
+            <div class="hstat-l">🚆 حرکت از تهران</div>
+            <div class="hstat-v">سه‌شنبه ۱۵ دی • ۲۰:۵۰</div>
+          </div>
+          <div class="hstat">
+            <div class="hstat-l">🌡 هوای دی شیراز</div>
+            <div class="hstat-v">روز ۱۳° آفتابی | شب ۰°</div>
+          </div>
+          <div class="hstat">
+            <div class="hstat-l">🚂 قطار رفت و برگشت</div>
+            <div class="hstat-v">۲ کوپه دربست اختصاصی</div>
+          </div>
+          <div class="hstat">
+            <div class="hstat-l">🏆 پیشنهاد طلایی</div>
+            <div class="hstat-v">مرخصی شنبه ۱۹ دی</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- HIGHLIGHT REEL -->
+    <section id="highlights">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">✨ ۶ صحنه ناب از شیراز و تخت جمشید</div>
+          <h2 class="sec-title">قراره دقیقاً کجاها بریم و چه عکس‌هایی بگیریم؟</h2>
+        </div>
+        <span class="sec-sub">به چپ بکشید و روی هر کارت بزنید 👈</span>
+      </div>
+
+      <div class="reel" id="storyReel"></div>
+
+      <div class="video-hub">
+        <div style="font-size:12.8px;">
+          <strong style="display:block; font-size:14px; margin-bottom:2px;">🎥 ویدیو و حال‌وهوای شیراز قبل از بستن چمدون:</strong>
+          <span style="color:var(--muted);">هم تیزر استوری همینجا رو ببینید، هم با ۱ کلیک برید سراغ ویدیوهای آپارات (بدون فیلترشکن) یا 4K یوتیوب:</span>
+        </div>
+        <div class="video-btns">
+          <button onclick="openTrailer(0)" class="m-btn active vb-full">▶ پخش تیزر استوری همینجا</button>
+          <a href="https://www.aparat.com/search/%D8%AC%D8%A7%D9%87%D8%A7%DB%8C+%D8%AF%DB%8C%D8%AF%D9%86%DB%8C+%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2+%D8%AA%D8%AE%D8%AA+%D8%AC%D9%85%D8%B4%DB%8C%D8%AF" target="_blank" rel="noopener" class="gmap-btn" style="background:var(--rose-soft); color:var(--rose); border-color:rgba(184,45,91,0.3);">🎬 آپارات (بدون VPN)</a>
+          <a href="https://www.youtube.com/results?search_query=Shiraz+Persepolis+Iran+4K+cinematic+travel" target="_blank" rel="noopener" class="gmap-btn">▶ 4K یوتیوب</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WINTER DAYLIGHT & REALITY CHECK -->
+    <section>
+      <div class="daylight-card">
+        <div class="sec-head" style="margin-bottom:6px;">
+          <div>
+            <div class="sec-kicker">☀️ مهندسی نور و آب‌وهوای دی‌ماه شیراز</div>
+            <h2 class="sec-title" style="font-size:17.5px;">چرا برنامه دقیقاً با این ساعت‌ها چیده شده؟</h2>
+          </div>
+          <span class="sec-sub">طلوع ۰۶:۵۴ • غروب ۱۷:۰۳ (فقط ۱۰ ساعت روز!)</span>
+        </div>
+
+        <div class="sun-bar">
+          <div class="sun-seg s-dawn"><strong>🌅 ۰۸:۰۰ – ۰۹:۳۰</strong>پنجره طلایی رقص نور شیشه‌های نصیرالملک</div>
+          <div class="sun-seg s-noon"><strong>🏛 ۰۹:۳۰ – ۱۵:۰۰</strong>آفتاب ۱۳ درجه عالی برای تخت جمشید و بافت قدیم</div>
+          <div class="sun-seg s-gold"><strong>🍊 ۱۵:۰۰ – ۱۷:۰۰</strong>نور طلایی غروب روی باغ ارم و دشت پاسارگاد</div>
+          <div class="sun-seg s-night"><strong>🌙 ۱۷:۰۰ به بعد</strong>تاریکی + سرمای نزدیک ۰° ← حافظیه، سعدیه، دروازه قرآن و کافه!</div>
+          <div class="sun-seg s-train"><strong>🚆 قانون ایستگاه قطار</strong>ایستگاه حوالی صدراست (۴۵ دقیقه راه!). حرکت برگشت حداکثر ۱۴:۱۵!</div>
+        </div>
+
+        <div class="facts-row">
+          <div class="fact-pill">
+            <strong>⚠️ نکته کلیدی تعطیلی بازار وکیل</strong>
+            چهارشنبه ۱۶ دی (عید مبعث) و جمعه ۱۸ دی، بازار و حمام وکیل معمولاً بسته‌اند! اما چون عید است (نه سوگواری)، تخت جمشید، نصیرالملک، حافظیه، سعدیه، باغ ارم و ارگ <strong>کاملاً بازند</strong>.
+          </div>
+          <div class="fact-pill">
+            <strong>❄️ گول «جنوب بودن» شیراز رو نخورید!</strong>
+            دی‌ماه سردترین فصل شیرازه! ظهرها با آفتاب عالی می‌شه با یه پلیور گشت، ولی از ۵ عصر به بعد دما تا <strong>صفر درجه</strong> پایین میاد؛ کاپشن گرم واجبه.
+          </div>
+          <div class="fact-pill">
+            <strong>🚐 رفت‌وآمد گروه ۶ تا ۸ نفره</strong>
+            بافت قدیم کاملاً پیاده‌ست! داخل شهر با ۲ اسنپ خیلی سریع و راحت جابه‌جا می‌شیم، و برای تخت جمشید <strong>۱ ون دربست با موزیک</strong> هم راحت‌تره هم ۱۰ برابر بیشتر خوش می‌گذره!
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-SCENARIO SWITCHER & VISUAL ITINERARY -->
+    <section id="itinerary">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">🗓 انتخاب بین ۲ حالت نهایی سفر</div>
+          <h2 class="sec-title">برنامه کامل ساعت‌به‌ساعت + لینک مستقیم گوگل‌مپ</h2>
+        </div>
+        <span class="sec-sub">حالت موردنظر رو انتخاب کنید تا کل برنامه و نقشه آپدیت شه</span>
+      </div>
+
+      <div class="scen-grid">
+        <button class="scen-card active" id="sc-btn-sat" onclick="selectScenario('sat')">
+          <div class="scen-top">
+            <span class="scen-badge win">🏆 پیشنهاد طلایی — بهترین ارزش</span>
+            <span class="scen-check">✓ فعال</span>
+          </div>
+          <h3>حالت ۱: یک روز مرخصی شنبه ۱۹ دی</h3>
+          <div class="s-dates">رفت سه‌شنبه شب ۱۵ دی ← برگشت شنبه ۱۹ دی ساعت ۱۶:۰۰ (۳ شب اقامت)</div>
+          <div class="scen-bullets">
+            <span class="mini-chip">✅ تخت جمشید + نقش رستم + پاسارگاد</span>
+            <span class="mini-chip">✅ بازار وکیل (پنج‌شنبه و شنبه باز)</span>
+            <span class="mini-chip">✅ باغ عفیف‌آباد + صبحانه شاپوری</span>
+            <span class="mini-chip">✅ یکشنبه سرحال سر کار</span>
+          </div>
+        </button>
+
+        <button class="scen-card" id="sc-btn-base" onclick="selectScenario('base')">
+          <div class="scen-top">
+            <span class="scen-badge fast">⚡ صفر روز مرخصی — فشرده و دقیق</span>
+            <span class="scen-check">✓ فعال</span>
+          </div>
+          <h3>حالت ۲: بدون مرخصی (برنامه پایه)</h3>
+          <div class="s-dates">رفت سه‌شنبه شب ۱۵ دی ← برگشت جمعه ۱۸ دی ساعت ۱۶:۰۰ (۲ شب اقامت)</div>
+          <div class="scen-bullets">
+            <span class="mini-chip">✅ تخت جمشید + نقش رستم (بدون پاسارگاد)</span>
+            <span class="mini-chip">⚠️ بازار وکیل فقط عصر پنج‌شنبه</span>
+            <span class="mini-chip">✅ نصیرالملک، باغ ارم، حافظیه، نارنجستان</span>
+            <span class="mini-chip">⏰ شنبه ۷:۱۵ مستقیم سر کار</span>
+          </div>
+        </button>
+      </div>
+
+      <div class="pitch-box" id="pitchSummary"></div>
+      <div id="daysContainer"></div>
+    </section>
+
+    <!-- REAL INTERACTIVE LEAFLET MAP -->
+    <section id="map-section">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">🗺 نقشه واقعی با مقیاس کیلومتر و نمای ماهواره‌ای</div>
+          <h2 class="sec-title">دقیق ببینید هر مکان کجاست و چقدر فاصله داره!</h2>
+        </div>
+        <span class="sec-sub">روی هر پین بزنید ← عکس + ساعت کاری + گوگل‌مپ</span>
+      </div>
+
+      <div class="map-shell">
+        <div class="map-toolbar">
+          <div class="tool-row">
+            <div class="pill-group" id="mapDayFilters"></div>
+            <div class="pill-group">
+              <button class="m-btn gold active" id="layer-osm" onclick="setMapLayer('osm')">🗺 نقشه فارسی/شهری</button>
+              <button class="m-btn gold" id="layer-topo" onclick="setMapLayer('topo')">⛰ توپوگرافی و کوهستان</button>
+              <button class="m-btn gold" id="layer-sat" onclick="setMapLayer('sat')">🛰 ماهواره‌ای</button>
+            </div>
+          </div>
+          <div class="tool-row">
+            <div class="pill-group">
+              <button class="m-btn" onclick="zoomPreset('oldtown')">🚶 بافت قدیم (۱/۵ کم)</button>
+              <button class="m-btn" onclick="zoomPreset('city')">🏙 داخل شهر شیراز</button>
+              <button class="m-btn" onclick="zoomPreset('train')">🚂 شهر + ایستگاه قطار</button>
+              <button class="m-btn" onclick="zoomPreset('all')">🌍 تا پاسارگاد (۱۳۵ کم)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-stage">
+          <button class="map-lock-btn" id="mapLockBtn" onclick="toggleMapDrag()">🔓 لمس نقشه باز است</button>
+          <div id="realMap"></div>
+        </div>
+
+        <div class="map-legend">
+          <div class="legend-dots">
+            <span class="ldot"><i style="background:#0a6e77"></i>روز ۱ (باغ و شب)</span>
+            <span class="ldot"><i style="background:#167a52"></i>روز ۲ (بافت قدیم)</span>
+            <span class="ldot"><i style="background:#b82d5b"></i>روز ۳ (تخت جمشید)</span>
+            <span class="ldot"><i style="background:#c97212"></i>روز ۴ (شاپوری و عفیف‌آباد)</span>
+            <span class="ldot"><i style="background:#2a4d8f"></i>راه‌آهن و رستوران</span>
+          </div>
+          <div>📏 مقیاس واقعی پایین چپ نقشه</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACCOMMODATION OPTIONS (VIBE ONLY, NO PRICES) -->
+    <section id="stay">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">🏡 انتخاب حال‌وهوای اقامت برای اکیپ ۶ تا ۸ نفره</div>
+          <h2 class="sec-title">کدوم مدل اقامت به جمع ما بیشتر میاد؟</h2>
+        </div>
+      </div>
+
+      <div class="stay-grid">
+        <div class="stay-card">
+          <h4>🏠 آپارتمان یا ویلای دربست <span class="chip move">بهترین برای دورهمی</span></h4>
+          <p>یه واحد ۲-۳ خوابه دربست حوالی زند، قصرالدشت یا ستارخان. آزادی کامل برای مافیا، بازی و شب‌نشینی ۶ تا ۸ نفره بدون مزاحمت و محدودیت!</p>
+          <div class="chips">
+            <span class="chip">آزادی کامل دورهمی شبانه</span>
+            <span class="chip warn">قوانین پذیرش گروه قبل رزرو چک شه</span>
+          </div>
+        </div>
+        <div class="stay-card">
+          <h4>🏡 بوم‌گردی / خانه سنتی <span class="chip photo">قشنگ‌ترین حس‌وحال</span></h4>
+          <p>حیاط با حوض فیروزه‌ای، صبحانه محلی و فاصله پیاده تا نصیرالملک، نارنجستان و بازار وکیل! (طاها، ماه‌منیر، نیایش، عمارت فیل — ۲ اتاق کنار هم).</p>
+          <div class="chips">
+            <span class="chip">پیاده تا کل بافت قدیم</span>
+            <span class="chip warn">محدودیت سر و صدا بعد ۲۳ شب</span>
+          </div>
+        </div>
+        <div class="stay-card">
+          <h4>🏨 هتل ۳ تا ۴ ستاره <span class="chip">گرم و بی‌دغدغه</span></h4>
+          <p>گرمایش مطمئن تو سرمای شب دی، صبحانه بوفه و اتاق امانات چمدان برای روز آخر. ۲ تا ۳ اتاق رزرو می‌شه (هتل کریمخان، ارگ، آریوبرزن).</p>
+          <div class="chips">
+            <span class="chip">صبحانه بوفه + امانات چمدان</span>
+            <span class="chip warn">قوانین رسمی‌تر نسبت به دربست</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOD & CAFES -->
+    <section id="food">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">🍽 شکم‌گردی و کافه‌های فوتوژنیک شیراز</div>
+          <h2 class="sec-title">کلم‌پلو، فالوده و بهترین کافه‌های عکاسی</h2>
+        </div>
+        <div class="pill-group">
+          <button class="m-btn active" onclick="renderFood('all', this)">همه</button>
+          <button class="m-btn" onclick="renderFood('food', this)">🍲 غذا و دسر</button>
+          <button class="m-btn" onclick="renderFood('cafe', this)">☕ کافه‌های عکاسی</button>
+        </div>
+      </div>
+      <div class="food-grid" id="foodGrid"></div>
+    </section>
+
+    <!-- TRAIN VIBE & CHECKLIST -->
+    <section id="train">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker">🚆 ترفندهای ۲ کوپه دربست و آمادگی زمستون</div>
+          <h2 class="sec-title">نکات قطار ۱۵ ساعته + چک‌لیست وسایل</h2>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="panel" style="padding:17px;">
+          <h3 style="font-size:15.5px; font-weight:900; margin-bottom:10px;">🎮 قانون طلایی ۲ کوپه دربست</h3>
+          <div style="display:flex; flex-direction:column; gap:10px; font-size:12.8px; color:var(--muted);">
+            <div><strong style="color:var(--text);">۱. چیدمان هوشمند دو کوپه:</strong> حتماً دو کوپه کنار هم بگیرید (مثلاً ۵ و ۶). یکی می‌شه «کوپه گپ و بازی» (مافیا، اونو، کُدنیمز)، یکی «کوپه خواب» برای هرکی زودتر خوابش اومد!</div>
+            <div><strong style="color:var(--text);">۲. سه‌راهی برق = نجات‌دهنده گروه:</strong> هر کوپه نهایتاً ۱-۲ پریز داره؛ یه سه‌راهی کوچک بیارید که همزمان گوشی‌ها و پاوربانک‌های ۶-۸ نفر شارژ شن.</div>
+            <div><strong style="color:var(--text);">۳. راهنمای تخت جمشید:</strong> سر در ورودی یه راهنمای محلی بگیرید تا به جای «چند تا سنگ»، کل داستان‌ها و شکوه هخامنشی جلوتون زنده بشه!</div>
+            <div><strong style="color:var(--text);">۴. نکته لباس اداری (حالت بدون مرخصی):</strong> اگر جمعه برمی‌گردید، یه دست لباس تمیز، مسواک و اسپری دم‌دستی تو قطار باشه تا صبح شنبه ۷:۱۵ مستقیم و سرحال برید شرکت.</div>
+          </div>
+        </div>
+
+        <div class="panel" style="padding:17px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; gap:8px;">
+            <h3 style="font-size:15.5px; font-weight:900;">🎒 چک‌لیست وسایل (تیک بزنید)</h3>
+            <span class="chip move" id="chkCount">۰ از ۱۰</span>
+          </div>
+          <div id="checklistWrap"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <div class="persian-tile-strip" style="border-radius:99px; max-width:260px; margin:0 auto 14px; height:8px;"></div>
+      سفرنامه تعاملی شیراز • دی ۱۴۰۵ • لینک‌های گوگل‌مپ مستقیم هستند و تصاویر واقعی به‌صورت زنده از Wikimedia بارگذاری می‌شوند.
+    </div>
+  </main>
+
+  <!-- PHOTO LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <div class="lb-card">
+      <div class="lb-img-wrap">
+        <img id="lbImg" alt="" />
+        <button class="lb-close" onclick="closeLightbox()" aria-label="بستن">✕</button>
+      </div>
+      <div class="lb-body">
+        <h3 id="lbTitle" style="font-size:17px; font-weight:900;"></h3>
+        <p id="lbDesc" style="font-size:13px; color:var(--muted);"></p>
+        <div id="lbChips" class="chips"></div>
+        <div class="lb-actions">
+          <a id="lbGmap" href="#" target="_blank" rel="noopener" class="btn-primary btn-teal" style="padding:9px 12px; font-size:12.4px;">📍 باز کردن در گوگل‌مپ</a>
+          <a id="lbAparat" href="#" target="_blank" rel="noopener" class="gmap-btn" style="padding:9px 12px; background:var(--rose-soft); color:var(--rose); border-color:rgba(184,45,91,0.3);">🎬 ویدیو در آپارات</a>
+          <button id="lbFocusMap" class="map-focus-btn" style="padding:9px 12px;">🗺 نمایش رو نقشه</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CINEMATIC STORY TRAILER MODAL -->
+  <div class="trailer-modal" id="trailerModal">
+    <div class="trailer-stage">
+      <img class="trailer-img" id="trailerImg" alt="" />
+      <div class="trailer-vignette"></div>
+      <div class="trailer-bars" id="trailerBars"></div>
+      <div class="trailer-top">
+        <span style="font-size:12.5px; font-weight:800;">🕌 تیزر شیراز • دی ۱۴۰۵</span>
+        <div style="display:flex; gap:6px;">
+          <button class="hero-sw-btn" id="trailerPauseBtn" onclick="toggleTrailerPause()">⏸ توقف</button>
+          <button class="hero-sw-btn" onclick="closeTrailer()">✕ بستن</button>
+        </div>
+      </div>
+      <div class="trailer-tap-zones">
+        <div onclick="stepTrailer(1)" title="بعدی"></div>
+        <div onclick="stepTrailer(-1)" title="قبلی"></div>
+      </div>
+      <div class="trailer-caption">
+        <span class="trailer-kicker" id="trKicker"></span>
+        <h3 id="trTitle"></h3>
+        <p id="trSub"></p>
+        <div class="trailer-actions">
+          <a id="trGmap" href="#" target="_blank" rel="noopener" class="vid-pill teal">📍 گوگل مپ</a>
+          <a id="trAparat" href="#" target="_blank" rel="noopener" class="vid-pill aparat">🎬 ویدیو در آپارات</a>
+          <button class="vid-pill full" onclick="stepTrailer(1)">اسلاید بعدی ← (یا روی سمت چپ تصویر بزنید)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const SPOTS = {
+      train: {
+        id: 'train', name: 'ایستگاه راه‌آهن شیراز', lat: 29.7646, lng: 52.4324,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=29.7646,52.4324',
+        hours: 'قطار برگشت ۱۶:۰۰ (حرکت از شهر حداکثر ۱۴:۱۵)',
+        photoTip: 'ایستگاه در ورودی شهر صدراست (۳۵ تا ۵۰ دقیقه تا مرکز شهر)',
+        desc: 'ایستگاه راه‌آهن شیراز در شمال‌غرب شهر قرار دارد؛ روز ورود با ۲ اسنپ حدود ۴۵ دقیقه تا مرکز راه است و روز برگشت حداکثر ۱۴:۱۵ باید راه بیفتید.',
+        wiki: [{lang:'fa', title:'ایستگاه_راه‌آهن_شیراز'}, {lang:'en', title:'Shiraz_railway_station'}],
+        commons: 'Shiraz railway station'
+      },
+      eram: {
+        id: 'eram', name: 'باغ ارم', lat: 29.6358, lng: 52.5253,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Eram+Garden+Shiraz',
+        hours: '۰۸:۰۰ تا ۱۸:۰۰ (زمستان)',
+        photoTip: '📸 ساعت طلایی ۱۵:۱۵ تا ۱۶:۵۰: انعکاس عمارت قاجاری در حوض + درختان نارنج!',
+        desc: 'باغ ثبت‌جهانی یونسکو با سروهای سر به فلک کشیده، درختان نارنج پربار در دی‌ماه و عمارت قاجاری چشم‌نواز.',
+        wiki: [{lang:'en', title:'Eram_Garden'}, {lang:'fa', title:'باغ_ارم'}],
+        commons: 'Eram Garden Shiraz'
+      },
+      hafez: {
+        id: 'hafez', name: 'حافظیه (آرامگاه حافظ)', lat: 29.6254, lng: 52.5583,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Tomb+of+Hafez+Shiraz',
+        hours: '۰۸:۳۰ تا ۲۱:۰۰ شب',
+        photoTip: '📸 بعد از غروب (۱۷:۱۵ تا ۱۹:۳۰) با نورپردازی طلایی، بهترین حال‌وهوا رو داره!',
+        desc: 'قلب تپنده شب‌های شیراز! فال حافظ گروهی، چای در چایخانه کنار آرامگاه و نورپردازی گرم ستون‌ها در شب.',
+        wiki: [{lang:'en', title:'Tomb_of_Hafez'}, {lang:'fa', title:'حافظیه'}],
+        commons: 'Tomb of Hafez Shiraz'
+      },
+      quran: {
+        id: 'quran', name: 'دروازه قرآن و بام خواجوی کرمانی', lat: 29.6355, lng: 52.5619,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Quran+Gate+Shiraz',
+        hours: 'باز ۲۴ ساعته (نورپردازی شب)',
+        photoTip: '📸 از پله‌های خواجوی کرمانی برید بالا؛ نمای شب کل شیراز زیر پاتونه!',
+        desc: 'دروازه تاریخی شمال‌شرق شیراز در تنگه الله‌اکبر؛ ۵ دقیقه اسنپ از حافظیه و دقیقاً کنار رستوران هفت‌خوان.',
+        wiki: [{lang:'en', title:"Qur'an_Gate"}, {lang:'fa', title:'دروازه_قرآن'}],
+        commons: 'Quran Gate Shiraz'
+      },
+      nasir: {
+        id: 'nasir', name: 'مسجد نصیرالملک (مسجد صورتی)', lat: 29.6086, lng: 52.5483,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Nasir+al-Mulk+Mosque+Shiraz',
+        hours: '۰۸:۰۰ تا ۱۲:۳۰ و ۱۵:۰۰ تا ۱۸:۰۰ (جمعه و مبعث باز!)',
+        photoTip: '📸 رأس ۰۸:۰۰ صبح دم در باشید! در دی‌ماه زاویه خورشید مایل و رنگین‌کمان شیشه‌های رنگی رویایی‌ترین حالت سال است!',
+        desc: 'یکی از مشهورترین لوکیشن‌های عکاسی دنیا! شاهکار معماری، کاشی‌های صورتی و رقص نور شیشه‌های ارسی روی فرش‌های شبستان.',
+        wiki: [{lang:'en', title:'Nasir-ol-Molk_Mosque'}, {lang:'fa', title:'مسجد_نصیرالملک'}],
+        commons: 'Nasir ol Molk Mosque stained glass'
+      },
+      zarnegar: {
+        id: 'zarnegar', name: 'کافه موزه زرنگار', lat: 29.6083, lng: 52.5503,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Zarnegar+Cafe+Museum+Shiraz',
+        hours: '۰۸:۳۰ تا ۲۲:۰۰',
+        photoTip: '📸 حوض فیروزه‌ای، گلدان‌های شمعدانی و پنجره ارسی؛ ۵ دقیقه پیاده بعد از نصیرالملک!',
+        desc: 'خانه قاجاری مرمت‌شده وسط بافت قدیم؛ بهترین جا برای صبحانه، چای بهارنارنج و عکس‌های پرتره صمیمی.',
+        wiki: [{lang:'en', title:'Shiraz'}, {lang:'fa', title:'خانه_تاریخی_شیراز'}],
+        commons: 'Shiraz traditional house courtyard pool'
+      },
+      qavam: {
+        id: 'qavam', name: 'نارنجستان قوام و خانه زینت‌الملک', lat: 29.6078, lng: 52.5525,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Narenjestan+Qavam+Shiraz',
+        hours: '۰۸:۰۰ تا ۱۷:۳۰ (زمستان)',
+        photoTip: '📸 ایوان آینه‌کاری با نمای درختان نارنج + نقاشی‌های سقف قاجاری!',
+        desc: 'دو عمارت قاجاری خارق‌العاده کنار هم با تالار آینه، باغ نارنج زمستونی و موزه مشاهیر فارس در زیرزمین زینت‌الملک.',
+        wiki: [{lang:'en', title:'Qavam_House'}, {lang:'fa', title:'باغ_نارنجستان_قوام'}],
+        commons: 'Narenjestan e Ghavam Shiraz'
+      },
+      vakilBath: {
+        id: 'vakilBath', name: 'حمام وکیل', lat: 29.6148, lng: 52.5451,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Vakil+Bath+Shiraz',
+        hours: 'روزهای کاری ۰۸:۳۰ تا ~۱۷:۰۰ (⚠️ جمعه و تعطیلات بسته)',
+        photoTip: '📸 ستون‌های سنگی مارپیچ، طاق‌های آجری و نورگیرهای سقف!',
+        desc: 'شاهکار معماری دوره زندیه؛ حتماً قبل از بازار وکیل ببینیدش چون زودتر بسته می‌شه.',
+        wiki: [{lang:'en', title:'Vakil_Bath'}, {lang:'fa', title:'حمام_وکیل'}],
+        commons: 'Vakil Bath Shiraz'
+      },
+      vakilBazaar: {
+        id: 'vakilBazaar', name: 'بازار وکیل و سرای مشیر', lat: 29.6136, lng: 52.5461,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Vakil+Bazaar+Shiraz',
+        hours: 'روزهای کاری ۰۸:۳۰ تا ۲۰:۳۰ (⚠️ جمعه و تعطیلات رسمی بسته)',
+        photoTip: '📸 حوض هشت‌ضلعی وسط سرای مشیر و طاق‌های متقارن بازار وکیل!',
+        desc: 'تپنده‌ترین بازار سنتی ایران! برای سوغات (مسقطی، بهارنارنج، عرقیات و صنایع دستی) حتماً در روز کاری بروید.',
+        wiki: [{lang:'en', title:'Vakil_Bazaar'}, {lang:'fa', title:'بازار_وکیل'}],
+        commons: 'Vakil Bazaar Shiraz'
+      },
+      arg: {
+        id: 'arg', name: 'ارگ کریمخان + فالوده پشت ارگ', lat: 29.6175, lng: 52.5447,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Arg+of+Karim+Khan+Shiraz',
+        hours: '۰۸:۰۰ تا ۲۰:۳۰ (جمعه‌ها هم باز!)',
+        photoTip: '📸 برج کج آجری ارگ در نور غروب + عکس دسته‌جمعی با کاسه‌های فالوده!',
+        desc: 'دژ آجری باشکوه کریم‌خان زند با برج کج معروفش؛ و درست پشت دیوارش معروف‌ترین فالوده شیرازی با آبلیمو تازه!',
+        wiki: [{lang:'en', title:'Arg_of_Karim_Khan'}, {lang:'fa', title:'ارگ_کریم‌خان'}],
+        commons: 'Arg of Karim Khan Shiraz'
+      },
+      saadi: {
+        id: 'saadi', name: 'سعدیه (آرامگاه سعدی)', lat: 29.6225, lng: 52.5831,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Tomb+of+Saadi+Shiraz',
+        hours: '۰۸:۳۰ تا ۲۱:۰۰ شب',
+        photoTip: '📸 گنبد فیروزه‌ای، حوض ماهی زیرزمینی و چایخانه سنتی کنار باغ!',
+        desc: 'آرامگاه شاعر بزرگ ایران با معماری مدرن-سنتی بی‌نظیر و چشمه آب جاری حوض ماهی.',
+        wiki: [{lang:'en', title:'Tomb_of_Saadi'}, {lang:'fa', title:'آرامگاه_سعدی'}],
+        commons: 'Tomb of Saadi Shiraz'
+      },
+      persepolis: {
+        id: 'persepolis', name: 'تخت جمشید (پرسپولیس)', lat: 29.9350, lng: 52.8900,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Persepolis+Iran',
+        hours: '۰۷:۳۰ تا ۱۷:۰۰ (بلیت) / ۱۷:۳۰ پایان بازدید',
+        photoTip: '📸 ۵ دقیقه پله‌ها رو تا «آرامگاه اردشیر» بالای کوه رحمت برید بالا! بهترین قاب پانورامای کل ایرانه!',
+        desc: 'پایتخت باشکوه هخامنشیان (۱ ساعت با ون از شیراز). گرفتن راهنمای محلی سر ورودی برای اکیپ ۶-۸ نفره تاریخ رو زنده می‌کنه!',
+        wiki: [{lang:'en', title:'Persepolis'}, {lang:'fa', title:'تخت_جمشید'}],
+        commons: 'Persepolis Iran'
+      },
+      rostam: {
+        id: 'rostam', name: 'نقش رستم', lat: 29.9889, lng: 52.8747,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Naqsh-e+Rostam+Iran',
+        hours: '۰۷:۳۰ تا ۱۷:۰۰',
+        photoTip: '📸 مقیاس عظیم آرامگاه‌های صخره‌ای داریوش و خشایارشا کنار کعبه زرتشت!',
+        desc: 'فقط ۱۰ دقیقه با ون از تخت جمشید! چهار آرامگاه غول‌پیکر در دل صخره + نقش‌برجسته‌های ساسانی و کعبه زرتشت.',
+        wiki: [{lang:'en', title:'Naqsh-e_Rostam'}, {lang:'fa', title:'نقش_رستم'}],
+        commons: 'Naqsh-e Rostam'
+      },
+      pasargadae: {
+        id: 'pasargadae', name: 'پاسارگاد (آرامگاه کوروش بزرگ)', lat: 30.1939, lng: 53.1670,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Tomb+of+Cyrus+Pasargadae',
+        hours: '۰۷:۳۰ تا ۱۷:۰۰',
+        photoTip: '📸 نور طلایی و مایلِ ساعت ۱۴ تا ۱۵:۴۵ روی دشت خلوت پاسارگاد و آرامگاه سنگی کوروش!',
+        desc: 'نخستین پایتخت هخامنشیان (۱ ساعت از نقش رستم)؛ یکی از بزرگ‌ترین دلایلی که مرخصی شنبه رو به شدت ارزشمند می‌کنه!',
+        wiki: [{lang:'en', title:'Tomb_of_Cyrus'}, {lang:'en', title:'Pasargadae'}],
+        commons: 'Tomb of Cyrus Pasargadae'
+      },
+      shapouri: {
+        id: 'shapouri', name: 'عمارت و کافه شاپوری', lat: 29.6190, lng: 52.5359,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Shapouri+House+Shiraz',
+        hours: '۰۸:۳۰ تا ۲۳:۰۰',
+        photoTip: '📸 بالکن ستون‌دار پهلوی اول، حوض بزرگ وسط باغ نارنج و صبحانه زیر آفتاب صبح!',
+        desc: 'بهشت عکاسان و کافه‌گردهای شیراز در خیابان انوری؛ ترکیب معماری ایرانی و اروپایی با کافه و رستوران فوق‌العاده.',
+        wiki: [{lang:'en', title:'Shapouri_House'}, {lang:'fa', title:'خانه_شاپوری'}],
+        commons: 'Shapouri House Shiraz'
+      },
+      afifabad: {
+        id: 'afifabad', name: 'باغ عفیف‌آباد', lat: 29.6232, lng: 52.4984,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Afif-Abad+Garden+Shiraz',
+        hours: '⚠️ زمستان دوشیفت: ۰۸:۰۰ تا ۱۲:۰۰ و ۱۵:۰۰ تا ۱۷:۰۰',
+        photoTip: '📸 کاشی‌کاری تاج‌گذاری خسرو پرویز بالای ایوان عمارت و راهروی درختان باغ!',
+        desc: 'یکی از زیباترین باغ‌عمارت‌های تاریخی شیراز با تالار آینه و موزه سلاح‌های تاریخی.',
+        wiki: [{lang:'en', title:'Afif-Abad_Garden'}, {lang:'fa', title:'باغ_عفیف‌آباد'}],
+        commons: 'Afif Abad Garden Shiraz'
+      },
+      sufi: {
+        id: 'sufi', name: 'رستوران صوفی (ستارخان)', lat: 29.6288, lng: 52.4955,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Sufi+Restaurant+Sattarkhan+Shiraz',
+        hours: '۱۲:۰۰ تا ۲۳:۳۰',
+        photoTip: '📸 کلم‌پلو اصیل شیرازی با سالاد شیرازی و دوغ محلی در سالن قاجاری با موسیقی زنده!',
+        desc: 'مشهورترین مقصد برای چشیدن کلم‌پلو اصیل شیرازی با کوفته‌قلقلی و سبزی معطر؛ بهترین انتخاب برای شام خداحافظی اکیپ.',
+        wiki: [{lang:'fa', title:'کلم‌پلو'}, {lang:'en', title:'Iranian_cuisine'}],
+        commons: 'Kalam polo Shiraz'
+      },
+      haftkhan: {
+        id: 'haftkhan', name: 'مجموعه ۷ طبقه هفت‌خوان', lat: 29.6368, lng: 52.5625,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Haft+Khan+Restaurant+Shiraz',
+        hours: '۱۲:۰۰ تا ۲۳:۳۰',
+        photoTip: '📸 خوان اول (فرود) در زیرزمین مخصوص غذاهای سنتی شیراز، دقیقاً کنار دروازه قرآن!',
+        desc: 'مجتمع شیک ۷ طبقه کنار دروازه قرآن؛ عالی برای شام بعد از حافظیه و بام خواجوی کرمانی.',
+        wiki: [{lang:'en', title:'Iranian_cuisine'}, {lang:'fa', title:'آشپزی_ایرانی'}],
+        commons: 'Chelow kabab Persian food'
+      },
+      faloodeh: {
+        id: 'faloodeh', name: 'فالوده شیرازی پشت ارگ کریمخان', lat: 29.6169, lng: 52.5446,
+        gmap: 'https://www.google.com/maps/search/?api=1&query=Faloodeh+Arg+Karim+Khan+Shiraz',
+        hours: '۱۰:۰۰ تا ۲۳:۰۰',
+        photoTip: '📸 نشستن روی سکوهای کنار دیوار آجری ارگ با کاسه فالوده و آبلیمو تازه!',
+        desc: 'ثبت‌شده در میراث ناملموس! رفتن به شیراز بدون فالوده پشت ارگ اصلاً حساب نمی‌شه!',
+        wiki: [{lang:'en', title:'Faloodeh'}, {lang:'fa', title:'فالوده_شیرازی'}],
+        commons: 'Faloodeh Shirazi'
+      }
+    };
+
+    const HIGHLIGHTS = [
+      { spot: 'nasir', badge: '۰۸:۰۰ صبح • عکاسی', title: 'رقص نور نصیرالملک', sub: 'پرتو رنگین‌کمان روی فرش‌های شبستان در آفتاب زمستونی' },
+      { spot: 'persepolis', badge: 'تاریخ ۲۵۰۰ ساله', title: 'تخت جمشید از بالا', sub: 'قاب پانوراما از بالای آرامگاه اردشیر روی کل کاخ‌ها' },
+      { spot: 'pasargadae', badge: 'مخصوص مرخصی شنبه', title: 'غروب پاسارگاد', sub: 'نور طلایی عصر روی آرامگاه کوروش بزرگ در دشت خلوت' },
+      { spot: 'hafez', badge: 'شب‌های شیراز', title: 'حافظیه زیر نور شب', sub: 'فال حافظ جمعی و چای داغ در هوای خنک دی‌ماه' },
+      { spot: 'shapouri', badge: 'کافه و پرتره', title: 'صبحانه عمارت شاپوری', sub: 'ستون‌های پهلوی، حوض آبی و درختان نارنج پربار' },
+      { spot: 'faloodeh', badge: 'شکم‌گردی واجب', title: 'فالوده پشت ارگ', sub: 'طعم اصیل فالوده و آبلیمو کنار دیوار آجری کریم‌خان' }
+    ];
+
+    const SCENARIOS = {
+      sat: {
+        nights: 3,
+        pitch: "🏆 <strong>چرا مرخصی شنبه بهترین تصمیمه؟</strong> جمعه (که بازار وکیل بسته‌ست) کامل می‌ره برای سفر جاده‌ای هخامنشی (تخت جمشید + نقش رستم + پاسارگاد)، پنج‌شنبه و شنبه بازار بازه، ۳ شب دورهمی دارید و شنبه صبح ۷:۱۵ مستقیم از قطار له نمی‌شید سر کار!",
+        kpis: [
+          { l: "اقامت مفید", v: "۳ شب / ۳ روز" },
+          { l: "پاسارگاد", v: "✅ کامل!" },
+          { l: "بازار وکیل", v: "پنج‌شنبه و شنبه" },
+          { l: "بازگشت به کار", v: "یکشنبه سرحال" }
+        ],
+        days: [
+          {
+            dayNum: 1, label: "روز ۱", color: "#0a6e77",
+            title: "چهارشنبه ۱۶ دی (تعطیل عید مبعث) — باغ ارم، حافظیه و شبِ شیراز",
+            spotsOrder: ['train', 'eram', 'hafez', 'quran'],
+            slots: [
+              { spot: 'train', time: '۱۲:۱۰ تا ۱۳:۳۰', title: 'ورود به راه‌آهن ← اقامتگاه + ناهار کلم‌پلو', desc: 'از ایستگاه (حوالی صدرا) با ۲ اسنپ حدود ۴۵ دقیقه تا مرکز شهر می‌ریم. تحویل کلید، گذاشتن کوله‌ها و اولین ناهار شیرازی (کلم‌پلو در رستوران صوفی یا شاطرعباس).', chips: [{t:'🚕 ۲ اسنپ (۴۵ دقیقه)', c:'move'}, {t:'🍲 شروع با کلم‌پلو', c:'warn'}] },
+              { spot: 'eram', time: '۱۵:۱۵ تا ۱۶:۵۵', title: 'باغ ارم در نور طلایی قبل غروب', desc: 'درختان سرو ناز و نارنج‌های پربار دی‌ماه + عکاسی از انعکاس عمارت قاجاری در حوض وسط باغ قبل از غروب ۱۷:۰۳!', chips: [{t:'📸 ساعت طلایی عکاسی', c:'photo'}, {t:'🚕 اسنپ ۱۰ دقیقه', c:'move'}] },
+              { spot: 'hafez', time: '۱۷:۱۵ تا ۱۹:۱۵', title: 'حافظیه در شب (نورپردازی رویایی)', desc: 'جادویی‌ترین تایم حافظیه دقیقاً بعد از غروبه! فال حافظ گروهی، عکس‌های شبانه و چای داغ در چایخانه کنار آرامگاه.', chips: [{t:'باز تا ۲۱:۰۰', c:'move'}, {t:'📸 نورپردازی شب', c:'photo'}] },
+              { spot: 'quran', time: '۱۹:۳۰ تا ۲۲:۰۰', title: 'دروازه قرآن + بام خواجوی کرمانی + شام هفت‌خوان', desc: 'پنج دقیقه اسنپ تا نمای شب شهر شیراز از بالای تپه خواجوی کرمانی؛ شام در طبقه سنتی هفت‌خوان (کنار دروازه قرآن) و شب‌نشینی شب اول در اقامتگاه!', chips: [{t:'📸 نمای شب شیراز', c:'photo'}, {t:'🍽 شام در هفت‌خوان', c:'warn'}] }
+            ]
+          },
+          {
+            dayNum: 2, label: "روز ۲", color: "#167a52",
+            title: "پنج‌شنبه ۱۷ دی (روز کاری) — حلقه پیاده‌روی طلایی بافت قدیم و بازار باز!",
+            spotsOrder: ['nasir', 'zarnegar', 'qavam', 'vakilBath', 'vakilBazaar', 'arg', 'saadi'],
+            slots: [
+              { spot: 'nasir', time: '۰۸:۰۰ تا ۰۹:۳۰', title: 'مسجد نصیرالملک (رأس ۸ صبح!)', desc: 'مهم‌ترین قرار عکاسی کل سفر! پنج‌شنبه خلوت‌تر از جمعه‌ست؛ رأس ۸ دم در باشید تا قبل از صف تورها، رقص نور شیشه‌های رنگی رو روی فرش‌ها شکار کنید.', chips: [{t:'📸 بهترین نور ۸:۰۰–۹:۳۰', c:'photo'}, {t:'معماری بی‌نظیر', c:'warn'}] },
+              { spot: 'zarnegar', time: '۰۹:۴۰ تا ۱۰:۳۰', title: 'صبحانه در کافه موزه زرنگار', desc: 'فقط ۵ دقیقه پیاده از نصیرالملک! حیاط قاجاری، حوض فیروزه‌ای، چای بهارنارنج و عکس‌های پرتره ناب.', chips: [{t:'🚶 ۵ دقیقه پیاده', c:'move'}, {t:'📸 کافه عکاسی', c:'photo'}] },
+              { spot: 'qavam', time: '۱۰:۴۰ تا ۱۲:۳۰', title: 'نارنجستان قوام + خانه زینت‌الملک', desc: '۳ دقیقه پیاده تا دو عمارت قاجاری متصل به هم؛ تالار آینه، باغ نارنج و موزه مشاهیر. بعدش ناهار سنتی خانگی در «خانه سنتی پرهامی» یا «قوام» (همون حوالی).', chips: [{t:'🚶 ۳ دقیقه پیاده', c:'move'}, {t:'📸 آینه‌کاری و نارنجستان', c:'photo'}] },
+              { spot: 'vakilBath', time: '۱۴:۳۰ تا ۱۵:۳۰', title: 'حمام وکیل (قبل از بسته شدن!)', desc: 'چون پنج‌شنبه روز کاریه کاملاً بازه! حتماً اول برید حمام وکیل (تا ~۱۷:۰۰ بازه)؛ ستون‌های مارپیچ و طاق‌هاش عالی‌ان.', chips: [{t:'⚠️ روز کاری بازه', c:'warn'}, {t:'🚶 ۱۰ دقیقه پیاده', c:'move'}] },
+              { spot: 'vakilBazaar', time: '۱۵:۳۰ تا ۱۷:۱۵', title: 'بازار وکیل و سرای مشیر', desc: 'گشت‌وگذار در بازار زنده و پرجنب‌وجوش، حوض سرای مشیر، ادویه، صنایع دستی و عرقیات شیراز.', chips: [{t:'🛍 بازار کاملاً باز', c:'move'}, {t:'📸 سرای مشیر', c:'photo'}] },
+              { spot: 'arg', time: '۱۷:۱۵ تا ۱۸:۳۰', title: 'ارگ کریمخان + فالوده پشت ارگ', desc: 'عکاسی از برج کج آجری ارگ در نور گرگ‌ومیش و خوردن کاسه فالوده با آبلیمو تازه پشت دیوار ارگ!', chips: [{t:'🍨 واجبِ کل سفر!', c:'photo'}, {t:'🚶 ۵ دقیقه پیاده', c:'move'}] },
+              { spot: 'saadi', time: '۱۸:۴۵ تا ۲۰:۳۰', title: 'سعدیه در شب (یا کافه فتح‌الملوکی/عمارت فیل)', desc: 'سعدیه تا ۲۱:۰۰ بازه و حوض ماهی و کاشی‌های فیروزه‌ایش شب‌ها فوق‌العاده‌ست. اگر پاها خسته بود، برید کافه فتح‌الملوکی یا عمارت فیل.', chips: [{t:'🚕 اسنپ ۱۵ دقیقه', c:'move'}] }
+            ]
+          },
+          {
+            dayNum: 3, label: "روز ۳", color: "#b82d5b",
+            title: "جمعه ۱۸ دی — روز حماسی هخامنشی (تخت جمشید + نقش رستم + پاسارگاد!)",
+            spotsOrder: ['persepolis', 'rostam', 'pasargadae', 'sufi'],
+            slots: [
+              { spot: 'persepolis', time: '۰۷:۴۵ تا ۱۱:۱۵', title: 'ون دربست ← تخت جمشید (با راهنما + آرامگاه اردشیر)', desc: 'جمعه جاده خلوت‌تره و چون بازار وکیل تعطیله هیچی از شهر از دست نمی‌ره! ۱ ساعت با ون و موزیک تا تخت جمشید؛ سر ورودی راهنما بگیرید و حتماً برید بالای آرامگاه اردشیر!', chips: [{t:'🚐 ون دربست (۱ ساعت)', c:'move'}, {t:'📸 آرامگاه اردشیر بالا', c:'photo'}, {t:'👟 کفش راحت + عینک آفتابی', c:'warn'}] },
+              { spot: 'rostam', time: '۱۱:۲۵ تا ۱۲:۳۰', title: 'نقش رستم (آرامگاه داریوش و کعبه زرتشت)', desc: 'فقط ۱۰ دقیقه با ون! صخره‌های غول‌پیکر با آرامگاه‌های هخامنشی و نقش‌برجسته‌های ساسانی زیر نور تمیز ظهر زمستون.', chips: [{t:'🚐 ۱۰ دقیقه فاصله', c:'move'}, {t:'📸 عظمت صخره‌ها', c:'photo'}] },
+              { spot: 'pasargadae', time: '۱۲:۳۰ تا ۱۵:۴۵', title: 'ناهار بین‌راهی ← پاسارگاد و آرامگاه کوروش بزرگ', desc: '۱ ساعت مسیر تا دشت پاسارگاد؛ ناهار سبک در راه و بازدید ۱/۵ ساعته از آرامگاه کوروش و کاخ‌ها زیر نور طلایی عصر.', chips: [{t:'🚐 ۱ ساعت جاده', c:'move'}, {t:'📸 نور طلایی عصر', c:'photo'}] },
+              { spot: 'sufi', time: '۱۷:۳۰ تا ۲۲:۰۰', title: 'برگشت به شیراز ← شام خداحافظی در رستوران صوفی', desc: 'برگشت ۱ ساعت و ۴۵ دقیقه تا شیراز. دوش و استراحت کوتاه و بعد شام خداحافظی مفصل (کلم‌پلو + موسیقی زنده سنتی) در صوفی + آخرین شب‌نشینی اکیپ!', chips: [{t:'🎸 موسیقی زنده + کلم‌پلو', c:'warn'}] }
+            ]
+          },
+          {
+            dayNum: 4, label: "روز ۴", color: "#c97212",
+            title: "شنبه ۱۹ دی (روز کاری) — صبحانه شاپوری، باغ عفیف‌آباد، سوغات و قطار ۱۶:۰۰",
+            spotsOrder: ['shapouri', 'afifabad', 'vakilBazaar', 'train'],
+            slots: [
+              { spot: 'shapouri', time: '۰۹:۰۰ تا ۱۰:۳۰', title: 'صبحانه و عکاسی در عمارت شاپوری', desc: 'تحویل کلید (کوله‌ها در امانات) و صبحانه مفصل زیر آفتاب صبح کنار حوض و ستون‌های عمارت شاپوری — بهترین عکس‌های اکیپ همینجا ثبت می‌شن!', chips: [{t:'📸 بهشت عکاسان', c:'photo'}] },
+              { spot: 'afifabad', time: '۱۰:۴۵ تا ۱۲:۰۰', title: 'باغ عفیف‌آباد (شیفت صبح تا ۱۲:۰۰)', desc: 'عمارت قاجاری، تالار آینه و باغ بزرگ عفیف‌آباد — حتماً قبل از ۱۲:۰۰ برید چون شیفت صبحش ۱۲ تموم می‌شه.', chips: [{t:'⚠️ شیفت صبح ۸ تا ۱۲', c:'warn'}, {t:'🚕 اسنپ ۱۵ دقیقه', c:'move'}] },
+              { spot: 'vakilBazaar', time: '۱۲:۱۵ تا ۱۳:۴۵', title: 'خرید سوغات تازه (شنبه بازار بازه!) + ناهار سبک', desc: 'مسقطی لاری تازه، بهارنارنج، عرقیات و خوراکی‌های قطار برگشت رو با خیال راحت بخرید و کوله‌ها رو بردارید.', chips: [{t:'🛍 سوغات شیراز', c:'move'}] },
+              { spot: 'train', time: '۱۴:۱۵ ← ۱۶:۰۰', title: 'حرکت به ایستگاه راه‌آهن ← قطار برگشت تهران', desc: 'حداکثر ۱۴:۱۵ تا ۱۴:۳۰ با ۲ اسنپ راه بیفتید سمت صدرا! قطار ۱۶:۰۰ حرکت می‌کنه و یکشنبه صبح ۷:۱۵ سرحال تهرانید.', chips: [{t:'⚠️ دیرتر از ۱۴:۳۰ نشه!', c:'warn'}, {t:'🚆 یکشنبه ۰۷:۱۵ تهران', c:'move'}] }
+            ]
+          }
+        ]
+      },
+
+      base: {
+        nights: 2,
+        pitch: "⚡ <strong>برنامه بدون مرخصی چطوره؟</strong> کاملاً شدنی و پرانرژیه! هم تخت جمشید و نقش رستم رو می‌بینید، هم نصیرالملک، هم بازار وکیل باز (عصر پنج‌شنبه)، هم باغ ارم و حافظیه و نارنجستان. فقط پاسارگاد و باغ عفیف‌آباد حذف می‌شن و شنبه صبح ۷:۱۵ مستقیم از قطار می‌رید شرکت.",
+        kpis: [
+          { l: "اقامت مفید", v: "۲ شب / ۲ روز" },
+          { l: "پاسارگاد", v: "❌ وقت نمی‌شه" },
+          { l: "بازار وکیل", v: "فقط پنج‌شنبه عصر" },
+          { l: "بازگشت به کار", v: "شنبه ۷:۱۵ مستقیم" }
+        ],
+        days: [
+          {
+            dayNum: 1, label: "روز ۱", color: "#0a6e77",
+            title: "چهارشنبه ۱۶ دی (تعطیل مبعث) — باغ ارم، حافظیه و دروازه قرآن",
+            spotsOrder: ['train', 'eram', 'hafez', 'quran'],
+            slots: [
+              { spot: 'train', time: '۱۲:۱۰ تا ۱۳:۳۰', title: 'ورود به راه‌آهن ← اقامتگاه + ناهار کلم‌پلو', desc: '۴۵ دقیقه با ۲ اسنپ تا مرکز شهر، تحویل اتاق و ناهار سریع و خوشمزه (کلم‌پلو در صوفی یا شاطرعباس).', chips: [{t:'🚕 ۲ اسنپ (۴۵ دقیقه)', c:'move'}] },
+              { spot: 'eram', time: '۱۵:۱۵ تا ۱۶:۵۵', title: 'باغ ارم در نور طلایی قبل غروب', desc: 'نارنج‌های زمستونی و انعکاس عمارت اصلی در حوض قبل از غروب ۱۷:۰۳.', chips: [{t:'📸 ساعت طلایی', c:'photo'}] },
+              { spot: 'hafez', time: '۱۷:۱۵ تا ۱۹:۱۵', title: 'حافظیه در شب', desc: 'فال حافظ جمعی و چای زیر نورپردازی شب حافظیه.', chips: [{t:'باز تا ۲۱:۰۰', c:'move'}, {t:'📸 عکاسی شب', c:'photo'}] },
+              { spot: 'quran', time: '۱۹:۳۰ تا ۲۱:۴۵', title: 'دروازه قرآن + بام خواجوی کرمانی + شام', desc: 'نمای شب شیراز و شام در هفت‌خوان یا مرکز شهر. شب اول خیلی دیر نخوابید چون فردا صبح ۰۷:۴۵ حرکته!', chips: [{t:'📸 نمای شب شیراز', c:'photo'}] }
+            ]
+          },
+          {
+            dayNum: 2, label: "روز ۲", color: "#167a52",
+            title: "پنج‌شنبه ۱۷ دی (تنها روز کاری!) — صبح تخت جمشید + عصر بازار وکیل باز",
+            spotsOrder: ['persepolis', 'rostam', 'vakilBath', 'vakilBazaar', 'arg', 'shapouri'],
+            slots: [
+              { spot: 'persepolis', time: '۰۷:۴۵ تا ۱۱:۱۵', title: 'ون دربست ← تخت جمشید (با راهنما + آرامگاه اردشیر)', desc: 'ساعت ۰۷:۴۵ حرکت کنید تا بعدازظهر به بازار وکیل باز برسید! حتماً برید بالای آرامگاه اردشیر.', chips: [{t:'🚐 ون دربست (۱ ساعت)', c:'move'}, {t:'📸 پانوراما از بالا', c:'photo'}] },
+              { spot: 'rostam', time: '۱۱:۲۵ تا ۱۲:۳۰', title: 'نقش رستم ← برگشت به شیراز (۱۳:۳۰)', desc: '۱۰ دقیقه فاصله از تخت جمشید؛ آرامگاه‌های صخره‌ای و کعبه زرتشت. ساعت ۱۲:۳۰ برگشت به شیراز (بدون پاسارگاد) و ناهار سنتی در پرهامی یا قوام.', chips: [{t:'رسیدن شیراز ۱۳:۳۰', c:'warn'}] },
+              { spot: 'vakilBath', time: '۱۵:۰۰ تا ۱۵:۴۵', title: 'حمام وکیل (تنها فرصت باز!)', desc: 'چون چهارشنبه (مبعث) و جمعه بسته‌ست، همین عصر پنج‌شنبه اول مستقیم برید حمام وکیل!', chips: [{t:'⚠️ قبل ۱۷:۰۰ ببینید', c:'warn'}] },
+              { spot: 'vakilBazaar', time: '۱۵:۴۵ تا ۱۷:۳۰', title: 'بازار وکیل و سرای مشیر + خرید سوغات', desc: 'همه سوغات‌ها (مسقطی و بهارنارنج) رو همینجا بخرید چون فردا جمعه بازار بسته‌ست!', chips: [{t:'🛍 خرید سوغات همینجا', c:'warn'}, {t:'📸 سرای مشیر', c:'photo'}] },
+              { spot: 'arg', time: '۱۷:۳۰ تا ۱۸:۴۵', title: 'ارگ کریمخان + فالوده پشت ارگ', desc: 'نورپردازی غروب ارگ و فالوده شیرازی واجب پشت دیوار ارگ!', chips: [{t:'🍨 فالوده پشت ارگ', c:'photo'}] },
+              { spot: 'shapouri', time: '۱۹:۰۰ تا ۲۱:۴۵', title: 'کافه و شام شب آخر در عمارت شاپوری', desc: 'استراحت، عکاسی و شام شب آخر شیراز در فضای بی‌نظیر عمارت شاپوری!', chips: [{t:'📸 عمارت شاپوری', c:'photo'}] }
+            ]
+          },
+          {
+            dayNum: 3, label: "روز ۳", color: "#b82d5b",
+            title: "جمعه ۱۸ دی — رقص نور نصیرالملک، نارنجستان و قطار برگشت ۱۶:۰۰",
+            spotsOrder: ['nasir', 'zarnegar', 'qavam', 'saadi', 'train'],
+            slots: [
+              { spot: 'nasir', time: '۰۸:۰۰ تا ۰۹:۳۰', title: 'مسجد نصیرالملک (رأس ۸ صبح — جمعه بازه!)', desc: 'کوله‌ها رو بذارید امانات اقامتگاه و رأس ۸ دم در باشید (جمعه بازه ولی شلوغ‌تره، پس زود رفتن حیاتیه!).', chips: [{t:'📸 بهترین نور ۸:۰۰–۹:۳۰', c:'photo'}] },
+              { spot: 'zarnegar', time: '۰۹:۴۰ تا ۱۰:۲۰', title: 'صبحانه در کافه موزه زرنگار', desc: '۵ دقیقه پیاده؛ استراحت کنار حوض فیروزه‌ای و شمعدانی‌ها.', chips: [{t:'🚶 ۵ دقیقه پیاده', c:'move'}] },
+              { spot: 'qavam', time: '۱۰:۳۰ تا ۱۲:۱۵', title: 'نارنجستان قوام + خانه زینت‌الملک', desc: '۳ دقیقه پیاده؛ آینه‌کاری، باغ نارنج و عمارت قاجاری.', chips: [{t:'🚶 ۳ دقیقه پیاده', c:'move'}, {t:'📸 عکاسی معماری', c:'photo'}] },
+              { spot: 'saadi', time: '۱۲:۳۰ تا ۱۳:۴۵', title: 'سعدیه (یا داخل ارگ کریمخان) + ناهار سریع', desc: 'هر دو جمعه‌ها بازند! بسته به انرژی اکیپ، سریع یه سر به سعدیه بزنید یا داخل ارگ رو ببینید و ناهار سبک بخورید.', chips: [{t:'⏰ ساعت ۱۴:۰۰ کوله‌ها دست‌تونه', c:'warn'}] },
+              { spot: 'train', time: '۱۴:۱۵ ← ۱۶:۰۰', title: 'حرکت به ایستگاه راه‌آهن ← قطار تهران', desc: 'حداکثر ۱۴:۳۰ با ۲ اسنپ راه بیفتید سمت صدرا! رسیدن شنبه صبح ۰۷:۱۵ تهران (مستقیم به سمت شرکت!).', chips: [{t:'⚠️ دیرتر از ۱۴:۳۰ نشه!', c:'warn'}, {t:'🚆 شنبه ۰۷:۱۵ تهران', c:'move'}] }
+            ]
+          }
+        ]
+      }
+    };
+
+    const FOOD_ITEMS = [
+      { spot: 'sufi', cat: 'food', tag: '🍲 اصیل‌ترین کلم‌پلو', title: 'رستوران صوفی (ستارخان)', desc: 'کلم‌پلو شیرازی با کوفته‌قلقلی و سبزی معطر + معماری قاجاری و موسیقی زنده سنتی. بهترین گزینه برای شام خداحافظی!' },
+      { spot: 'faloodeh', cat: 'food', tag: '🍨 واجبِ کل سفر', title: 'فالوده پشت ارگ کریمخان', desc: 'نشستن کنار دیوار آجری ارگ کریمخان با کاسه فالوده یخی و آبلیمو تازه یا شربت آلبالو؛ یه خاطره کلاسیک شیرازی!' },
+      { spot: 'haftkhan', cat: 'food', tag: '🍽 شیک کنار دروازه قرآن', title: 'مجموعه ۷ طبقه هفت‌خوان', desc: 'خوان اول (فرود) در زیرزمین مخصوص غذاهای سنتی شیرازه؛ کیفیت خیلی بالا و عالی برای شام بعد از حافظیه.' },
+      { spot: 'shapouri', cat: 'cafe', tag: '📸 بهشت عکاسی', title: 'کافه و عمارت شاپوری', desc: 'عمارت دوطبقه پهلوی با بالکن ستون‌دار، حوض بزرگ و درختان نارنج؛ صبحانه یا عصرونه اینجا عکس‌ها رو شاهکار می‌کنه!' },
+      { spot: 'zarnegar', cat: 'cafe', tag: '☕ قاجاری کنار نصیرالملک', title: 'کافه موزه زرنگار', desc: '۵ دقیقه پیاده از نصیرالملک! حیاط دنج با حوض فیروزه‌ای، پنجره ارسی و چای بهارنارنج؛ بهترین صبحانه بعد از عکاسی صبح.' },
+      { spot: 'qavam', cat: 'food', tag: '🏠 غذای خونگی بافت قدیم', title: 'خانه سنتی پرهامی (بافت قدیم)', desc: 'کلم‌پلو، شیرازی‌پلو و دوپیازه آلو به سبک خونگی، تو یه حیاط قدیمی صمیمی وسط مسیر پیاده‌روی بازار وکیل و نارنجستان.' }
+    ];
+
+    const CHECKLIST = [
+      'کاپشن گرم / پافر + لباس لایه‌لایه (شب‌های دی شیراز تا ۰ درجه سرد می‌شه!)',
+      'کفش پیاده‌روی راحت (برای تخت جمشید و حلقه پیاده‌روی بافت قدیم)',
+      'عینک آفتابی و ضدآفتاب (آفتاب زمستونی تخت جمشید و پاسارگاد مستقیمه)',
+      'سه‌راهی برق کوچک + پاوربانک (برای ۲ کوپه ۶ تا ۸ نفره حیاتیه!)',
+      'بردگیم / مافیا / اونو / کُدنیمز برای شب‌نشینی ۱۵ ساعته قطار',
+      'اصل کارت ملی (الزامی برای قطار و پذیرش اقامتگاه)',
+      'حافظه خالی گوشی / دوربین + شارژر (شیراز بهشت عکاسیه!)',
+      'بالش گردنی / هندزفری برای خواب راحت‌تر تو قطار',
+      'کمی پول نقد خرد (برای راهنمای تخت جمشید و فالوده)',
+      'یک دست لباس تمیز دم‌دستی (اگر شنبه صبح مستقیم از قطار می‌رید شرکت)'
+    ];
+
+    // ================= WIKIMEDIA PHOTO LOADER =================
+    const photoCache = {};
+    const photoPromises = {};
+
+    function upgradeThumb(url) {
+      if (!url) return url;
+      return url.replace(/\/(\d+)px-/, (m, w) => parseInt(w, 10) < 800 ? '/800px-' : m);
+    }
+
+    async function resolveSpotPhoto(spotKey) {
+      if (photoCache[spotKey]) return photoCache[spotKey];
+      const storageKey = 'shz_img_v3_' + spotKey;
+      try {
+        const cached = sessionStorage.getItem(storageKey);
+        if (cached) { photoCache[spotKey] = cached; return cached; }
+      } catch(e) {}
+      if (photoPromises[spotKey]) return photoPromises[spotKey];
+
+      const spot = SPOTS[spotKey];
+      if (!spot) return null;
+
+      photoPromises[spotKey] = (async () => {
+        for (const w of (spot.wiki || [])) {
+          try {
+            const url = `https://${w.lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(w.title)}`;
+            const res = await fetch(url);
+            if (!res.ok) continue;
+            const data = await res.json();
+            const img = (data.thumbnail && data.thumbnail.source) || (data.originalimage && data.originalimage.source);
+            if (img && !img.endsWith('.svg')) {
+              const best = upgradeThumb(img);
+              photoCache[spotKey] = best;
+              try { sessionStorage.setItem(storageKey, best); } catch(e) {}
+              return best;
+            }
+          } catch(e) {}
+        }
+        if (spot.commons) {
+          try {
+            const api = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(spot.commons + ' filetype:bitmap')}&gsrlimit=3&prop=imageinfo&iiprop=url&iiurlwidth=800&format=json&origin=*`;
+            const res = await fetch(api);
+            if (res.ok) {
+              const data = await res.json();
+              const pages = data.query && data.query.pages ? Object.values(data.query.pages) : [];
+              for (const pg of pages) {
+                const ii = pg.imageinfo && pg.imageinfo[0];
+                const u = ii && (ii.thumburl || ii.url);
+                if (u && /\.(jpe?g|png|webp)/i.test(u)) {
+                  photoCache[spotKey] = u;
+                  try { sessionStorage.setItem(storageKey, u); } catch(e) {}
+                  return u;
+                }
+              }
+            }
+          } catch(e) {}
+        }
+        return null;
+      })();
+
+      return photoPromises[spotKey];
+    }
+
+    function hydrateImages(root = document) {
+      root.querySelectorAll('img[data-wiki]').forEach(img => {
+        const key = img.getAttribute('data-wiki');
+        resolveSpotPhoto(key).then(src => {
+          if (src) {
+            img.onload = () => img.classList.add('loaded');
+            img.src = src;
+          }
+        });
+      });
+    }
+
+    // ================= STATE =================
+    let state = { scenario: 'sat', mapDay: 'all', mapLayer: 'osm', mapDragEnabled: true };
+
+    function buildDayRouteUrl(spotKeys) {
+      return `https://www.google.com/maps/dir/${spotKeys.map(k => `${SPOTS[k].lat},${SPOTS[k].lng}`).join('/')}`;
+    }
+
+    function renderReel() {
+      document.getElementById('storyReel').innerHTML = HIGHLIGHTS.map(h => `
+        <div class="story-card img-loading-bg" onclick="openLightbox('${h.spot}')">
+          <img data-wiki="${h.spot}" alt="${h.title}" />
+          <div class="story-grad"></div>
+          <span class="story-badge">${h.badge}</span>
+          <div class="story-body">
+            <h3>${h.title}</h3>
+            <p>${h.sub}</p>
+          </div>
+        </div>
+      `).join('');
+      hydrateImages(document.getElementById('storyReel'));
+    }
+
+    function selectScenario(key) {
+      state.scenario = key;
+      state.mapDay = 'all';
+      document.getElementById('sc-btn-sat').classList.toggle('active', key === 'sat');
+      document.getElementById('sc-btn-base').classList.toggle('active', key === 'base');
+
+      const sc = SCENARIOS[key];
+      document.getElementById('pitchSummary').innerHTML = `
+        <div class="pitch-text">${sc.pitch}</div>
+        <div class="pitch-kpis">
+          ${sc.kpis.map(k => `<div class="pkpi"><small>${k.l}</small><strong>${k.v}</strong></div>`).join('')}
+        </div>
+      `;
+
+      document.getElementById('daysContainer').innerHTML = sc.days.map(d => `
+        <div class="day-section">
+          <div class="day-head">
+            <div class="day-head-left">
+              <span class="day-tag" style="background:${d.color}">${d.label}</span>
+              <h3>${d.title}</h3>
+            </div>
+            <a href="${buildDayRouteUrl(d.spotsOrder)}" target="_blank" rel="noopener" class="day-route-btn">
+              🧭 مسیر کامل این روز روی Google Maps
+            </a>
+          </div>
+          <div class="stops-list">
+            ${d.slots.map(sl => {
+              const sp = SPOTS[sl.spot];
+              return `
+                <article class="stop-card">
+                  <div class="stop-img-wrap img-loading-bg" onclick="openLightbox('${sl.spot}')">
+                    <img data-wiki="${sl.spot}" alt="${sp.name}" />
+                    <div class="stop-img-scrim"></div>
+                    <span class="stop-time-badge">🕒 ${sl.time}</span>
+                    <span class="img-zoom-badge">🔍 عکس بزرگ</span>
+                  </div>
+                  <div class="stop-body">
+                    <div>
+                      <div class="stop-title">${sl.title}</div>
+                      <p class="stop-desc">${sl.desc}</p>
+                    </div>
+                    <div class="stop-meta">
+                      <div class="chips">
+                        ${sl.chips.map(c => `<span class="chip ${c.c}">${c.t}</span>`).join('')}
+                      </div>
+                      <div class="stop-actions">
+                        <a href="${sp.gmap}" target="_blank" rel="noopener" class="gmap-btn">📍 گوگل مپ</a>
+                        <button class="map-focus-btn" onclick="focusSpotOnMap('${sl.spot}')">🗺 رو نقشه</button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      hydrateImages(document.getElementById('daysContainer'));
+      renderMapFilters();
+      drawMapRoutes();
+    }
+
+    // ================= REAL LEAFLET INTERACTIVE MAP =================
+    let map, tileLayers = {}, activeTile, markersGroup, routesGroup, markerIndex = {};
+
+    function initMap() {
+      if (typeof L === 'undefined') {
+        document.getElementById('realMap').innerHTML = '<div style="padding:32px; text-align:center; color:var(--muted);">برای نمایش نقشه تعاملی اتصال اینترنت لازم است. همه دکمه‌های «📍 گوگل مپ» مستقیم کار می‌کنند.</div>';
+        return;
+      }
+
+      const isMobile = window.innerWidth <= 780;
+      map = L.map('realMap', {
+        zoomControl: true,
+        scrollWheelZoom: false,
+        dragging: !isMobile // On mobile, start locked so page scroll never gets stuck; 1 tap unlocks!
+      }).setView([29.622, 52.548], 13);
+
+      state.mapDragEnabled = !isMobile;
+      updateMapLockUI();
+
+      tileLayers.osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors', maxZoom: 19
+      });
+      tileLayers.topo = L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap &copy; OpenTopoMap', maxZoom: 17
+      });
+      tileLayers.sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+        attribution: '&copy; Esri Satellite', maxZoom: 18
+      });
+
+      activeTile = tileLayers.osm.addTo(map);
+      L.control.scale({ metric: true, imperial: false, position: 'bottomleft' }).addTo(map);
+
+      routesGroup = L.layerGroup().addTo(map);
+      markersGroup = L.layerGroup().addTo(map);
+
+      renderMapFilters();
+      drawMapRoutes();
+      zoomPreset('city');
+    }
+
+    function toggleMapDrag() {
+      if (!map) return;
+      state.mapDragEnabled = !state.mapDragEnabled;
+      if (state.mapDragEnabled) map.dragging.enable();
+      else map.dragging.disable();
+      updateMapLockUI();
+    }
+
+    function updateMapLockUI() {
+      const btn = document.getElementById('mapLockBtn');
+      if (!btn) return;
+      btn.textContent = state.mapDragEnabled ? '🔓 حرکت نقشه باز است (برای قفل بزنید)' : '🔒 نقشه قفل است (برای جابه‌جایی بزنید)';
+    }
+
+    function setMapLayer(name) {
+      if (!map || !tileLayers[name]) return;
+      state.mapLayer = name;
+      map.removeLayer(activeTile);
+      activeTile = tileLayers[name].addTo(map);
+      ['osm','topo','sat'].forEach(k => document.getElementById('layer-'+k).classList.toggle('active', k === name));
+    }
+
+    function renderMapFilters() {
+      const sc = SCENARIOS[state.scenario];
+      const btns = [{ k: 'all', t: '✨ کل مسیر' }, ...sc.days.map(d => ({ k: 'd' + d.dayNum, t: d.label }))];
+      document.getElementById('mapDayFilters').innerHTML = btns.map(b => `
+        <button class="m-btn ${state.mapDay === b.k ? 'active' : ''}" onclick="filterMapDay('${b.k}')">${b.t}</button>
+      `).join('');
+    }
+
+    function filterMapDay(k) {
+      state.mapDay = k;
+      renderMapFilters();
+      drawMapRoutes(true);
+    }
+
+    function makePin(num, color) {
+      return L.divIcon({
+        className: '',
+        html: `<div class="custom-pin" style="background:${color}"><span>${num}</span></div>`,
+        iconSize: [28, 28],
+        iconAnchor: [14, 28],
+        popupAnchor: [0, -26]
+      });
+    }
+
+    function makePopupHtml(spotKey) {
+      const sp = SPOTS[spotKey];
+      const imgSrc = photoCache[spotKey] || '';
+      return `
+        <div>
+          <img class="pop-img" id="pop-img-${spotKey}" src="${imgSrc}" alt="${sp.name}" />
+          <div class="pop-body">
+            <div class="pop-title">${sp.name}</div>
+            <div class="pop-desc">${sp.hours}<br/>${sp.photoTip}</div>
+            <a class="pop-link" href="${sp.gmap}" target="_blank" rel="noopener">📍 باز کردن در Google Maps</a>
+          </div>
+        </div>
+      `;
+    }
+
+    function drawMapRoutes(fitToView = false) {
+      if (!map) return;
+      routesGroup.clearLayers();
+      markersGroup.clearLayers();
+      markerIndex = {};
+
+      const sc = SCENARIOS[state.scenario];
+      const daysToShow = state.mapDay === 'all' ? sc.days : sc.days.filter(d => ('d' + d.dayNum) === state.mapDay);
+      const bounds = [];
+
+      daysToShow.forEach(d => {
+        const latlngs = d.spotsOrder.map(k => [SPOTS[k].lat, SPOTS[k].lng]);
+        L.polyline(latlngs, {
+          color: d.color, weight: 4, opacity: 0.85,
+          dashArray: d.dayNum === 3 && state.scenario === 'sat' ? '8 8' : null
+        }).addTo(routesGroup);
+
+        d.spotsOrder.forEach((k, idx) => {
+          const sp = SPOTS[k];
+          bounds.push([sp.lat, sp.lng]);
+          const pinColor = k === 'train' ? '#2a4d8f' : d.color;
+          const m = L.marker([sp.lat, sp.lng], { icon: makePin((idx + 1).toLocaleString('fa-IR'), pinColor) })
+            .addTo(markersGroup)
+            .bindPopup(() => makePopupHtml(k), { maxWidth: 240 });
+          m.on('popupopen', () => {
+            resolveSpotPhoto(k).then(url => {
+              const el = document.getElementById('pop-img-' + k);
+              if (el && url) el.src = url;
+            });
+          });
+          if (!markerIndex[k]) markerIndex[k] = m;
+        });
+      });
+
+      if (state.mapDay === 'all') {
+        ['sufi', 'haftkhan', 'faloodeh'].forEach(k => {
+          if (markerIndex[k]) return;
+          const sp = SPOTS[k];
+          const m = L.marker([sp.lat, sp.lng], { icon: makePin('🍽', '#2a4d8f') })
+            .addTo(markersGroup)
+            .bindPopup(() => makePopupHtml(k), { maxWidth: 240 });
+          m.on('popupopen', () => {
+            resolveSpotPhoto(k).then(url => {
+              const el = document.getElementById('pop-img-' + k);
+              if (el && url) el.src = url;
+            });
+          });
+          markerIndex[k] = m;
+        });
+      }
+
+      if (fitToView && bounds.length) {
+        map.fitBounds(bounds, { padding: [36, 36], maxZoom: 15 });
+      }
+    }
+
+    function zoomPreset(type) {
+      if (!map) return;
+      if (type === 'oldtown') map.fitBounds([[29.6065, 52.5345], [29.6205, 52.5540]], { padding: [24, 24] });
+      else if (type === 'city') map.fitBounds([[29.605, 52.492], [29.640, 52.587]], { padding: [28, 28] });
+      else if (type === 'train') map.fitBounds([[29.605, 52.425], [29.772, 52.587]], { padding: [28, 28] });
+      else {
+        const sc = SCENARIOS[state.scenario];
+        map.fitBounds(sc.days.flatMap(d => d.spotsOrder.map(k => [SPOTS[k].lat, SPOTS[k].lng])), { padding: [32, 32] });
+      }
+    }
+
+    function focusSpotOnMap(spotKey) {
+      document.getElementById('map-section').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => {
+        if (!map) return;
+        if (!markerIndex[spotKey]) { state.mapDay = 'all'; renderMapFilters(); drawMapRoutes(false); }
+        const sp = SPOTS[spotKey];
+        map.setView([sp.lat, sp.lng], 15, { animate: true });
+        if (markerIndex[spotKey]) markerIndex[spotKey].openPopup();
+      }, 450);
+    }
+
+    // ================= FOOD & CAFES =================
+    function renderFood(cat = 'all', btn = null) {
+      if (btn) {
+        btn.parentElement.querySelectorAll('.m-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
+      const list = cat === 'all' ? FOOD_ITEMS : FOOD_ITEMS.filter(x => x.cat === cat);
+      document.getElementById('foodGrid').innerHTML = list.map(f => {
+        const sp = SPOTS[f.spot];
+        return `
+          <div class="food-card">
+            <div class="food-img img-loading-bg" onclick="openLightbox('${f.spot}')">
+              <img data-wiki="${f.spot}" alt="${f.title}" />
+              <span class="food-tag">${f.tag}</span>
+            </div>
+            <div class="food-body">
+              <div>
+                <h3>${f.title}</h3>
+                <p>${f.desc}</p>
+              </div>
+              <div class="food-actions">
+                <a href="${sp.gmap}" target="_blank" rel="noopener" class="gmap-btn">📍 گوگل مپ</a>
+                <button class="map-focus-btn" onclick="focusSpotOnMap('${f.spot}')">🗺 رو نقشه</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+      hydrateImages(document.getElementById('foodGrid'));
+    }
+
+    // ================= CHECKLIST =================
+    function renderChecklist() {
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem('shz_chk_v3') || '{}'); } catch(e) {}
+      document.getElementById('checklistWrap').innerHTML = CHECKLIST.map((t, i) => `
+        <label class="check-item ${saved[i]?'done':''}" id="ci-${i}">
+          <input type="checkbox" ${saved[i]?'checked':''} onchange="toggleChk(${i}, this.checked)" />
+          <span>${t}</span>
+        </label>
+      `).join('');
+      const cnt = Object.values(saved).filter(Boolean).length;
+      document.getElementById('chkCount').textContent = `${cnt.toLocaleString('fa-IR')} از ${CHECKLIST.length.toLocaleString('fa-IR')}`;
+    }
+
+    function toggleChk(i, val) {
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem('shz_chk_v3') || '{}'); } catch(e) {}
+      saved[i] = val;
+      try { localStorage.setItem('shz_chk_v3', JSON.stringify(saved)); } catch(e) {}
+      document.getElementById('ci-' + i).classList.toggle('done', val);
+      const cnt = Object.values(saved).filter(Boolean).length;
+      document.getElementById('chkCount').textContent = `${cnt.toLocaleString('fa-IR')} از ${CHECKLIST.length.toLocaleString('fa-IR')}`;
+    }
+
+    // ================= LIGHTBOX =================
+    function openLightbox(spotKey) {
+      const sp = SPOTS[spotKey];
+      if (!sp) return;
+      document.getElementById('lbTitle').textContent = sp.name;
+      document.getElementById('lbDesc').textContent = sp.desc;
+      document.getElementById('lbChips').innerHTML = `
+        <span class="chip move">🕒 ${sp.hours}</span>
+        <span class="chip photo">${sp.photoTip}</span>
+      `;
+      document.getElementById('lbGmap').href = sp.gmap;
+      document.getElementById('lbAparat').href = 'https://www.aparat.com/search/' + encodeURIComponent(sp.name + ' شیراز');
+      document.getElementById('lbFocusMap').onclick = () => { closeLightbox(); focusSpotOnMap(spotKey); };
+      const img = document.getElementById('lbImg');
+      img.src = photoCache[spotKey] || '';
+      resolveSpotPhoto(spotKey).then(src => { if (src) img.src = src; });
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox() { document.getElementById('lightbox').classList.remove('open'); }
+
+    // ================= CINEMATIC STORY TRAILER =================
+    const TRAILER_SLIDES = [
+      { spot: 'nasir', kicker: 'صحنه ۱ • ۰۸:۰۰ صبح شیراز', title: 'رقص نورِ مسجد صورتی', sub: 'پرتوهای رنگین‌کمانی شیشه‌های رنگی روی فرش‌های شبستان در آفتاب مایل زمستونی!' },
+      { spot: 'persepolis', kicker: 'صحنه ۲ • ۲۵۰۰ سال شکوه', title: 'تخت جمشید از بالای آرامگاه اردشیر', sub: 'یه ون دربست با موزیک و خنده تا پایتخت هخامنشیان؛ صعود ۵ دقیقه‌ای تا بالا برای پانورامای کل کاخ‌ها!' },
+      { spot: 'rostam', kicker: 'صحنه ۳ • ۱۰ دقیقه بعد از تخت جمشید', title: 'عظمت صخره‌های نقش رستم', sub: 'آرامگاه‌های غول‌پیکر داریوش و خشایارشا در دل کوه و کعبه زرتشت زیر نور کریستالی ظهر دی‌ماه.' },
+      { spot: 'pasargadae', kicker: 'صحنه ۴ • مخصوص مرخصی شنبه 🏆', title: 'نور طلایی عصر در پاسارگاد', sub: 'قدم زدن در دشت خلوت پاسارگاد کنار آرامگاه کوروش بزرگ — لحظه‌ای که هیچ‌وقت از یادتون نمی‌ره.' },
+      { spot: 'eram', kicker: 'صحنه ۵ • ساعت طلایی ۱۵:۳۰', title: 'باغ ارم و نارنج‌های زمستونی', sub: 'درختان نارنج پربار در چله زمستون و انعکاس عمارت قاجاری در حوض وسط باغ قبل از غروب ۱۷:۰۳.' },
+      { spot: 'hafez', kicker: 'صحنه ۶ • شب‌های شاعرانه شیراز', title: 'فال حافظ زیر نورپردازی شب', sub: 'چای داغ کنار حافظیه در هوای خنک شبانه، بعدش نمای شب کل شیراز از بام خواجوی کرمانی!' },
+      { spot: 'shapouri', kicker: 'صحنه ۷ • صبحانه و عکاسی پرتره', title: 'عمارت شاپوری و فالوده پشت ارگ', sub: 'از صبحانه کنار حوض ستون‌دار عمارت شاپوری تا کاسه فالوده یخی با آبلیمو پشت دیوار آجری ارگ!' }
+    ];
+
+    let trIdx = 0, trPaused = false, trTimer = null, trStart = 0, trElapsed = 0;
+    const TR_DURATION = 5200;
+
+    function openTrailer(startIdx = 0) {
+      trIdx = startIdx; trPaused = false;
+      document.getElementById('trailerPauseBtn').textContent = '⏸ توقف';
+      document.getElementById('trailerBars').innerHTML = TRAILER_SLIDES.map((_, i) => `<div class="t-bar"><div class="t-bar-fill" id="tbf-${i}"></div></div>`).join('');
+      document.getElementById('trailerModal').classList.add('open');
+      showTrailerSlide(trIdx);
+    }
+
+    function showTrailerSlide(i) {
+      clearInterval(trTimer);
+      trIdx = (i + TRAILER_SLIDES.length) % TRAILER_SLIDES.length;
+      const sl = TRAILER_SLIDES[trIdx];
+      const sp = SPOTS[sl.spot];
+      TRAILER_SLIDES.forEach((_, idx) => { const el = document.getElementById('tbf-' + idx); if (el) el.style.width = idx < trIdx ? '100%' : '0%'; });
+
+      document.getElementById('trKicker').textContent = sl.kicker;
+      document.getElementById('trTitle').textContent = sl.title;
+      document.getElementById('trSub').textContent = sl.sub;
+      document.getElementById('trGmap').href = sp.gmap;
+      document.getElementById('trAparat').href = 'https://www.aparat.com/search/' + encodeURIComponent(sp.name + ' شیراز');
+
+      const img = document.getElementById('trailerImg');
+      img.classList.remove('zooming');
+      img.style.opacity = '0.25';
+      resolveSpotPhoto(sl.spot).then(src => {
+        if (src) img.src = src;
+        requestAnimationFrame(() => { img.style.opacity = '1'; img.classList.add('zooming'); });
+      });
+
+      trElapsed = 0; trStart = Date.now();
+      if (!trPaused) startTrailerTick();
+    }
+
+    function startTrailerTick() {
+      clearInterval(trTimer);
+      trStart = Date.now() - trElapsed;
+      trTimer = setInterval(() => {
+        trElapsed = Date.now() - trStart;
+        const bar = document.getElementById('tbf-' + trIdx);
+        if (bar) bar.style.width = Math.min(100, (trElapsed / TR_DURATION) * 100) + '%';
+        if (trElapsed >= TR_DURATION) {
+          if (trIdx < TRAILER_SLIDES.length - 1) showTrailerSlide(trIdx + 1);
+          else closeTrailer();
+        }
+      }, 60);
+    }
+
+    function stepTrailer(delta) { showTrailerSlide(trIdx + delta); }
+    function toggleTrailerPause() {
+      trPaused = !trPaused;
+      document.getElementById('trailerPauseBtn').textContent = trPaused ? '▶ ادامه' : '⏸ توقف';
+      if (trPaused) clearInterval(trTimer); else startTrailerTick();
+    }
+    function closeTrailer() { clearInterval(trTimer); document.getElementById('trailerModal').classList.remove('open'); }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { closeLightbox(); closeTrailer(); }
+      if (document.getElementById('trailerModal').classList.contains('open')) {
+        if (e.key === 'ArrowLeft') stepTrailer(1);
+        if (e.key === 'ArrowRight') stepTrailer(-1);
+        if (e.key === ' ') { e.preventDefault(); toggleTrailerPause(); }
+      }
+    });
+
+    // ================= HERO SWITCHER, THEME & SCROLL SPY =================
+    function setHeroBg(spotKey, btn) {
+      document.querySelectorAll('.hero-sw-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      const img = document.getElementById('heroBgImg');
+      resolveSpotPhoto(spotKey).then(src => {
+        if (!src) return;
+        img.classList.remove('loaded');
+        setTimeout(() => { img.onload = () => img.classList.add('loaded'); img.src = src; }, 100);
+      });
+    }
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const isLight = html.getAttribute('data-theme') === 'light';
+      html.setAttribute('data-theme', isLight ? 'dark' : 'light');
+      document.getElementById('themeBtn').textContent = isLight ? '☀️ روز شیراز' : '🌙 شب حافظیه';
+    }
+
+    function setupScrollSpy() {
+      const links = document.querySelectorAll('.mobile-nav a');
+      const ids = ['itinerary', 'map-section', 'stay', 'food', 'train'];
+      if (!('IntersectionObserver' in window)) return;
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(en => {
+          if (en.isIntersecting) {
+            links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+          }
+        });
+      }, { rootMargin: '-25% 0px -60% 0px' });
+      ids.forEach(id => { const el = document.getElementById(id); if (el) obs.observe(el); });
+    }
+
+    // ================= INIT =================
+    hydrateImages(document.querySelector('.hero-wrap'));
+    renderReel();
+    selectScenario('sat');
+    renderFood('all');
+    renderChecklist();
+    setupScrollSpy();
+    window.addEventListener('load', () => {
+      if (typeof L === 'undefined') {
+        const s = document.createElement('script');
+        s.src = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js';
+        s.onload = () => initMap();
+        document.body.appendChild(s);
+      } else {
+        initMap();
+      }
+      Object.keys(SPOTS).forEach(k => resolveSpotPhoto(k));
+    });
+  </script>
+</body>
+</html>
