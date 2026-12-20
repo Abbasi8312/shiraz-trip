@@ -1719,8 +1719,8 @@
         hours: '۰۸:۳۰ تا ۲۲:۰۰',
         photoTip: '📸 حوض فیروزه‌ای، گلدان‌های شمعدانی و پنجره ارسی؛ ۵ دقیقه پیاده بعد از نصیرالملک!',
         desc: 'خانه قاجاری مرمت‌شده وسط بافت قدیم؛ بهترین جا برای صبحانه، چای بهارنارنج و عکس‌های پرتره صمیمی.',
-        wiki: [{lang:'en', title:'Shiraz'}, {lang:'fa', title:'خانه_تاریخی_شیراز'}],
-        commons: 'Shiraz traditional house courtyard pool'
+        enTitle: 'Shiraz', faTitle: 'سرای_مشیر',
+        commons: 'Shiraz traditional house courtyard'
       },
       qavam: {
         id: 'qavam', name: 'نارنجستان قوام و خانه زینت‌الملک', lat: 29.6078, lng: 52.5525,
@@ -1983,77 +1983,123 @@
       'یک دست لباس تمیز دم‌دستی (اگر شنبه صبح مستقیم از قطار می‌رید شرکت)'
     ];
 
-    // ================= WIKIMEDIA PHOTO LOADER =================
-    const photoCache = {};
-    const photoPromises = {};
+    // ================= BATCHED OFFICIAL WIKIMEDIA PHOTO LOADER (NO CUSTOM WIDTH REWRITING!) =================
+    // Uses Wikimedia's official standard 960px step via batched MediaWiki API (only 2 total HTTP requests!)
+    const WIKI_MAP = {
+      train:      { fa: 'ایستگاه_راه‌آهن_شیراز', en: 'Shiraz_railway_station' },
+      eram:       { en: 'Eram_Garden', fa: 'باغ_ارم' },
+      hafez:      { en: 'Tomb_of_Hafez', fa: 'حافظیه' },
+      quran:      { en: "Qur'an_Gate", fa: 'دروازه_قرآن' },
+      nasir:      { en: 'Nasir-ol-Molk_Mosque', fa: 'مسجد_نصیرالملک' },
+      zarnegar:   { fa: 'سرای_مشیر', en: 'Shiraz' },
+      qavam:      { en: 'Qavam_House', fa: 'باغ_نارنجستان_قوام' },
+      vakilBath:  { en: 'Vakil_Bath', fa: 'حمام_وکیل' },
+      vakilBazaar:{ en: 'Vakil_Bazaar', fa: 'بازار_وکیل' },
+      arg:        { en: 'Arg_of_Karim_Khan', fa: 'ارگ_کریم‌خان' },
+      saadi:      { en: 'Tomb_of_Saadi', fa: 'آرامگاه_سعدی' },
+      persepolis: { en: 'Persepolis', fa: 'تخت_جمشید' },
+      rostam:     { en: 'Naqsh-e_Rostam', fa: 'نقش_رستم' },
+      pasargadae: { en: 'Tomb_of_Cyrus', fa: 'پاسارگاد' },
+      shapouri:   { en: 'Shapouri_House', fa: 'خانه_شاپوری' },
+      afifabad:   { en: 'Afif-Abad_Garden', fa: 'باغ_عفیف‌آباد' },
+      sufi:       { fa: 'کلم‌پلو', en: 'Iranian_cuisine' },
+      haftkhan:   { fa: 'چلوکباب', en: 'Chelow_kabab' },
+      faloodeh:   { en: 'Faloodeh', fa: 'فالوده_شیرازی' }
+    };
 
-    function upgradeThumb(url) {
-      if (!url) return url;
-      return url.replace(/\/(\d+)px-/, (m, w) => parseInt(w, 10) < 800 ? '/800px-' : m);
+    const photoCache = {}; // spotKey -> { thumb, orig }
+    let batchReadyPromise = null;
+
+    async function fetchWikiBatch(lang, titles) {
+      const map = {};
+      if (!titles.length) return map;
+      try {
+        const url = `https://${lang}.wikipedia.org/w/api.php?action=query&titles=${encodeURIComponent(titles.join('|'))}&prop=pageimages&piprop=thumbnail|original&pithumbsize=960&redirects=1&format=json&origin=*`;
+        const res = await fetch(url);
+        if (!res.ok) return map;
+        const data = await res.json();
+        const norm = {};
+        (data.query && data.query.normalized || []).forEach(n => { norm[n.from] = n.to; });
+        const redir = {};
+        (data.query && data.query.redirects || []).forEach(r => { redir[r.from] = r.to; });
+        const byTitle = {};
+        Object.values((data.query && data.query.pages) || {}).forEach(pg => {
+          const thumb = pg.thumbnail && pg.thumbnail.source;
+          const orig = pg.original && pg.original.source;
+          if ((thumb && !thumb.endsWith('.svg')) || (orig && !orig.endsWith('.svg'))) {
+            byTitle[pg.title] = { thumb: thumb || orig, orig: orig || thumb };
+          }
+        });
+        titles.forEach(raw => {
+          let cur = norm[raw] || raw.replace(/_/g, ' ');
+          if (norm[cur]) cur = norm[cur];
+          let guard = 0;
+          while (redir[cur] && guard++ < 5) cur = redir[cur];
+          if (byTitle[cur]) map[raw] = byTitle[cur];
+        });
+      } catch (e) {}
+      return map;
+    }
+
+    function ensurePhotosLoaded() {
+      if (batchReadyPromise) return batchReadyPromise;
+      batchReadyPromise = (async () => {
+        // Check sessionStorage v4 first
+        let cachedAll = null;
+        try { cachedAll = JSON.parse(sessionStorage.getItem('shz_photos_v4') || 'null'); } catch(e) {}
+        if (cachedAll && Object.keys(cachedAll).length >= 12) {
+          Object.assign(photoCache, cachedAll);
+          return photoCache;
+        }
+
+        const enTitles = [...new Set(Object.values(WIKI_MAP).map(x => x.en).filter(Boolean))];
+        const faTitles = [...new Set(Object.values(WIKI_MAP).map(x => x.fa).filter(Boolean))];
+        const [enRes, faRes] = await Promise.all([
+          fetchWikiBatch('en', enTitles),
+          fetchWikiBatch('fa', faTitles)
+        ]);
+
+        Object.entries(WIKI_MAP).forEach(([key, cfg]) => {
+          // Prefer exact match; for Persian-first dishes/train check fa first
+          const preferFa = (key === 'sufi' || key === 'haftkhan' || key === 'train' || key === 'zarnegar');
+          const primary = preferFa ? (faRes[cfg.fa] || enRes[cfg.en]) : (enRes[cfg.en] || faRes[cfg.fa]);
+          if (primary) photoCache[key] = primary;
+        });
+
+        try { sessionStorage.setItem('shz_photos_v4', JSON.stringify(photoCache)); } catch(e) {}
+        return photoCache;
+      })();
+      return batchReadyPromise;
     }
 
     async function resolveSpotPhoto(spotKey) {
-      if (photoCache[spotKey]) return photoCache[spotKey];
-      const storageKey = 'shz_img_v3_' + spotKey;
-      try {
-        const cached = sessionStorage.getItem(storageKey);
-        if (cached) { photoCache[spotKey] = cached; return cached; }
-      } catch(e) {}
-      if (photoPromises[spotKey]) return photoPromises[spotKey];
+      await ensurePhotosLoaded();
+      const entry = photoCache[spotKey];
+      return entry ? entry.thumb : null;
+    }
 
-      const spot = SPOTS[spotKey];
-      if (!spot) return null;
-
-      photoPromises[spotKey] = (async () => {
-        for (const w of (spot.wiki || [])) {
-          try {
-            const url = `https://${w.lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(w.title)}`;
-            const res = await fetch(url);
-            if (!res.ok) continue;
-            const data = await res.json();
-            const img = (data.thumbnail && data.thumbnail.source) || (data.originalimage && data.originalimage.source);
-            if (img && !img.endsWith('.svg')) {
-              const best = upgradeThumb(img);
-              photoCache[spotKey] = best;
-              try { sessionStorage.setItem(storageKey, best); } catch(e) {}
-              return best;
-            }
-          } catch(e) {}
-        }
-        if (spot.commons) {
-          try {
-            const api = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(spot.commons + ' filetype:bitmap')}&gsrlimit=3&prop=imageinfo&iiprop=url&iiurlwidth=800&format=json&origin=*`;
-            const res = await fetch(api);
-            if (res.ok) {
-              const data = await res.json();
-              const pages = data.query && data.query.pages ? Object.values(data.query.pages) : [];
-              for (const pg of pages) {
-                const ii = pg.imageinfo && pg.imageinfo[0];
-                const u = ii && (ii.thumburl || ii.url);
-                if (u && /\.(jpe?g|png|webp)/i.test(u)) {
-                  photoCache[spotKey] = u;
-                  try { sessionStorage.setItem(storageKey, u); } catch(e) {}
-                  return u;
-                }
-              }
-            }
-          } catch(e) {}
-        }
-        return null;
-      })();
-
-      return photoPromises[spotKey];
+    function applyPhotoToImg(img, key) {
+      img.referrerPolicy = 'no-referrer';
+      ensurePhotosLoaded().then(() => {
+        const entry = photoCache[key];
+        if (!entry) return;
+        const markLoaded = () => img.classList.add('loaded');
+        img.onload = markLoaded;
+        img.onerror = () => {
+          if (entry.orig && img.src !== entry.orig) {
+            img.onerror = null;
+            img.src = entry.orig;
+          }
+        };
+        img.src = entry.thumb;
+        if (img.complete && img.naturalWidth > 0) markLoaded();
+      });
     }
 
     function hydrateImages(root = document) {
       root.querySelectorAll('img[data-wiki]').forEach(img => {
         const key = img.getAttribute('data-wiki');
-        resolveSpotPhoto(key).then(src => {
-          if (src) {
-            img.onload = () => img.classList.add('loaded');
-            img.src = src;
-          }
-        });
+        applyPhotoToImg(img, key);
       });
     }
 
@@ -2230,10 +2276,10 @@
 
     function makePopupHtml(spotKey) {
       const sp = SPOTS[spotKey];
-      const imgSrc = photoCache[spotKey] || '';
+      const imgSrc = (photoCache[spotKey] && photoCache[spotKey].thumb) || '';
       return `
         <div>
-          <img class="pop-img" id="pop-img-${spotKey}" src="${imgSrc}" alt="${sp.name}" />
+          <img class="pop-img" id="pop-img-${spotKey}" referrerpolicy="no-referrer" src="${imgSrc}" alt="${sp.name}" />
           <div class="pop-body">
             <div class="pop-title">${sp.name}</div>
             <div class="pop-desc">${sp.hours}<br/>${sp.photoTip}</div>
@@ -2390,7 +2436,8 @@
       document.getElementById('lbAparat').href = 'https://www.aparat.com/search/' + encodeURIComponent(sp.name + ' شیراز');
       document.getElementById('lbFocusMap').onclick = () => { closeLightbox(); focusSpotOnMap(spotKey); };
       const img = document.getElementById('lbImg');
-      img.src = photoCache[spotKey] || '';
+      img.referrerPolicy = 'no-referrer';
+      img.src = (photoCache[spotKey] && photoCache[spotKey].thumb) || '';
       resolveSpotPhoto(spotKey).then(src => { if (src) img.src = src; });
       document.getElementById('lightbox').classList.add('open');
     }
@@ -2432,6 +2479,7 @@
       document.getElementById('trAparat').href = 'https://www.aparat.com/search/' + encodeURIComponent(sp.name + ' شیراز');
 
       const img = document.getElementById('trailerImg');
+      img.referrerPolicy = 'no-referrer';
       img.classList.remove('zooming');
       img.style.opacity = '0.25';
       resolveSpotPhoto(sl.spot).then(src => {
@@ -2479,10 +2527,16 @@
       document.querySelectorAll('.hero-sw-btn').forEach(b => b.classList.remove('active'));
       if (btn) btn.classList.add('active');
       const img = document.getElementById('heroBgImg');
+      img.referrerPolicy = 'no-referrer';
       resolveSpotPhoto(spotKey).then(src => {
         if (!src) return;
         img.classList.remove('loaded');
-        setTimeout(() => { img.onload = () => img.classList.add('loaded'); img.src = src; }, 100);
+        setTimeout(() => {
+          const done = () => img.classList.add('loaded');
+          img.onload = done;
+          img.src = src;
+          if (img.complete && img.naturalWidth > 0) done();
+        }, 100);
       });
     }
 
@@ -2523,7 +2577,7 @@
       } else {
         initMap();
       }
-      Object.keys(SPOTS).forEach(k => resolveSpotPhoto(k));
+      ensurePhotosLoaded();
     });
   </script>
 </body>
